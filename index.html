@@ -1,0 +1,3655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+
+.rb-sec-lob-nav__container::-webkit-scrollbar {
+  display: none;
+}
+
+.rb-sec-lob-nav__tab {
+  white-space: nowrap;
+  padding: 10px 18px;
+  border-radius: 20px;
+  font-weight: 500;
+  text-decoration: none;
+  color: #444;
+  background: #f5f5f5;
+  transition: all 0.3s ease;
+}
+
+.rb-sec-lob-nav__tab:hover {
+  background: #fff;
+  color: #734b8e;
+  border-color: #734b8e;
+}
+
+.rb-sec-lob-nav__tab.is-active {
+  /* background: linear-gradient(135deg, #0d6efd, #5a9bff);
+  color: #fff; */
+}
+
+/* Arrow buttons */
+.rb-nav-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 30px;
+  width: 30px;
+  border-radius: 50%;
+  border: none;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.3s ease;
+}
+
+.rb-nav-arrow:hover {
+  background: #734b8e;
+  color: #fff;
+}
+
+.rb-nav-arrow.left {
+  left: 8px;
+}
+
+.rb-nav-arrow.right {
+  right: 8px;
+}
+
+.rb-nav-arrow i {
+  font-size: 14px;
+}
+
+
+
+    </style>
+
+</head>
+<body>
+<section class="rb-sec-hero-fire">
+  <div class="rb-sec-hero-fire__layout">
+
+    <div class="rb-sec-hero-fire__rail"></div>
+
+    <div class="container rb-sec-hero-fire__grid">
+      <div class="row align-items-start">
+
+        <!-- LEFT -->
+        <div class="col-lg-8 col-md-8 col-12">
+          <div class="rb-sec-hero-fire__eyebrow">
+            Corporate Risk Advisory
+          </div>
+
+          <h1 class="rb-sec-hero-fire__title">
+            Fire Insurance <span>for Businesses</span>
+          </h1>
+
+          <div class="rb-sec-hero-fire__subtitle">
+            Protect your commercial property, stock, and operations with clarity.
+          </div>
+
+          <p class="rb-sec-hero-fire__desc">
+            Fire-related losses—whether caused by short circuit, electrical faults, overheating, or 
+            neighbouring hazards—can bring business operations to a standstill. A structured fire 
+            insurance plan protects not just the physical assets but your contracts, continuity, and financial stability.
+          </p>
+
+          <div class="rb-sec-hero-fire__divider"></div>
+
+          <div class="rb-sec-hero-fire__values">
+            <div class="rb-sec-hero-fire__value">
+              <h6>Advisory Expertise</h6>
+              <p>Transparent, structured assessment of property, occupancy, and values.</p>
+            </div>
+
+            <div class="rb-sec-hero-fire__value">
+              <h6>Accurate Multi-Insurer Quotes</h6>
+              <p>RBIQ prepares compliant RFQs for faster insurer responses.</p>
+            </div>
+
+            <div class="rb-sec-hero-fire__value">
+              <h6>Claims Support & Servicing</h6>
+              <p>Dedicated guidance during claims with audit-friendly documentation.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="col-lg-4 col-md-4 col-12">
+          <div class="rb-sec-hero-fire__lead">
+
+            <div class="rb-sec-hero-fire__lead-title">
+              Get Fire Insurance options for your Commercial Property
+            </div>
+
+            <div class="mb-3">
+              <select class="form-select rb-sec-hero-fire__field">
+                <option selected>Select Property Type</option>
+                <option>Factory / Plant</option>
+                <option>Warehouse</option>
+                <option>Office</option>
+                <option>Retail / Shop</option>
+              </select>
+            </div>
+
+            <div class="mb-3">
+              <input type="tel"
+                     class="form-control rb-sec-hero-fire__field"
+                     placeholder="Mobile Number">
+            </div>
+
+            <div class="form-check mb-4">
+              <input class="form-check-input" type="checkbox" id="rbFireWA">
+              <label class="form-check-label" for="rbFireWA">
+                WhatsApp Consent Toggle
+              </label>
+            </div>
+
+            <button class="btn rb-sec-hero-fire__cta w-100">
+              Continue
+            </button>
+
+            <div class="rb-sec-hero-fire__micro">
+              By clicking Continue, you agree to receive advisory communication from RiskBirbal. This is an educational interaction and does not guarantee policy issuance or claim approval.
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="rb-sec-lob-nav">
+  <div class="rb-sec-lob-nav__wrap rb-sec-lob-nav__sticky">
+
+    <button class="rb-nav-arrow left" aria-label="Scroll left">
+      <i class="fa fa-chevron-left"></i>
+    </button>
+
+    <nav class="container">
+      <div class="rb-sec-lob-nav__container">
+         <a href="#why_this_insurance " class="rb-sec-lob-nav__tab is-active">
+          Why This Insurance Matters
+        </a>
+
+        <a href="#what-is-lob" class="rb-sec-lob-nav__tab">
+          What is {{LOB_NAME}}
+        </a>
+
+        <a href="#birbal_insight" class="rb-sec-lob-nav__tab">
+          Birbal Insight
+        </a>
+
+        <a href="#coverage" class="rb-sec-lob-nav__tab">
+          Coverage Structure
+        </a>
+
+        <a href="#exclusions" class="rb-sec-lob-nav__tab">
+         Exclusions & Grey Areas 
+        </a>
+
+        <a href="#add-Ons" class="rb-sec-lob-nav__tab">
+          Add-On Covers & Extensions
+        </a>
+
+        <a href="#by_this_insurance" class="rb-sec-lob-nav__tab">
+          Who Should Buy This Insurance?
+        </a>
+
+        <a href="#how_it_works" class="rb-sec-lob-nav__tab">
+         How It Works
+        </a>
+
+        <a href="#claims_support" class="rb-sec-lob-nav__tab">
+          Claims Support & Claim Readiness
+        </a>
+        <a href="#faqs" class="rb-sec-lob-nav__tab">
+          FAQs
+        </a>
+        <a href="#legal_disclosures" class="rb-sec-lob-nav__tab">
+          Legal & Regulatory Disclosures
+        </a>
+        <a href="#riskbirbal_eco" class="rb-sec-lob-nav__tab">
+          The RiskBirbal Ecosystem 
+        </a>
+        <a href="#combined_summary" class="rb-sec-lob-nav__tab">
+          Combined Summary & Conversion Booster
+        </a>
+
+         <a href="#fire_insurance" class="rb-sec-lob-nav__tab">
+          Fire Insurance Articles
+        </a>
+        <a href="#rb_bussiness" class="rb-sec-lob-nav__tab">
+          Customer Reviews
+        </a>
+      </div>
+    </nav>
+
+    <button class="rb-nav-arrow right" aria-label="Scroll right">
+      <i class="fa fa-chevron-right"></i>
+    </button>
+
+  </div>
+</section>
+
+
+<!--  -->
+
+<!-- section 3 -->
+
+<section class="rb-sec-why-fire" id="why_this_insurance">
+  <div class="container">
+
+    <!-- HEADER -->
+    <div class="rb-sec-why-fire__header">
+      <h2 class="rb-sec-why-fire__title">
+        Why Fire Insurance Matters for Your Business
+      </h2>
+
+      <p class="rb-sec-why-fire__intro">
+        Fire-related events—whether caused by short circuit, electrical malfunction,
+        overheating of machinery, flammable stock, or neighbouring property fire—can
+        escalate rapidly. Even a single incident can damage key assets, interrupt
+        operations, cause contractual penalties, and disrupt supply chains. Fire
+        Insurance creates a financial safety barrier that keeps your business stable
+        during such events.
+      </p>
+    </div>
+
+    <!-- RISK CARDS -->
+    <div class="rb-sec-why-fire__risk-grid">
+
+      <div class="rb-sec-why-fire__risk-card">
+        <div class="rb-sec-why-fire__risk-no">RISK 01</div>
+        <div class="rb-sec-why-fire__risk-title">Operational Disruption</div>
+        <div class="rb-sec-why-fire__risk-text">
+          Even a small fire outbreak can stop production lines, delay dispatches,
+          and disrupt service delivery.
+        </div>
+      </div>
+
+      <div class="rb-sec-why-fire__risk-card">
+        <div class="rb-sec-why-fire__risk-no">RISK 02</div>
+        <div class="rb-sec-why-fire__risk-title">Asset Damage &amp; Loss</div>
+        <div class="rb-sec-why-fire__risk-text">
+          Buildings, equipment, raw materials, inventory, electronics, utilities,
+          and furniture are all vulnerable.
+        </div>
+      </div>
+
+      <div class="rb-sec-why-fire__risk-card">
+        <div class="rb-sec-why-fire__risk-no">RISK 03</div>
+        <div class="rb-sec-why-fire__risk-title">
+          Contractual Compliance &amp; Audit Requirements
+        </div>
+        <div class="rb-sec-why-fire__risk-text">
+          Landlords, enterprise clients, and lenders often mandate Fire Insurance
+          before site onboarding or loan processing.
+        </div>
+      </div>
+
+      <div class="rb-sec-why-fire__risk-card">
+        <div class="rb-sec-why-fire__risk-no">RISK 04</div>
+        <div class="rb-sec-why-fire__risk-title">
+          Financial Loss &amp; Liquidity Shock
+        </div>
+        <div class="rb-sec-why-fire__risk-text">
+          Asset replacement, repairs, and downtime can create major financial strain
+          without proper insurance.
+        </div>
+      </div>
+
+    </div>
+
+    <!-- BENEFITS -->
+
+    <div class="rb-sec-why-fire__benefits-title">
+            <h3>Benefit Cards</h3>
+            <span class="rb-sec-why-fire__benefits-line"></span>
+    </div>
+
+    <div class="rb-sec-why-fire__benefits">
+         
+
+      <div class="rb-sec-why-fire__benefit">
+        <h6>Protect Physical Assets</h6>
+        <p>
+          Safeguards building, machinery, contents, and stock against fire and allied perils.
+        </p>
+      </div>
+
+      <div class="rb-sec-why-fire__benefit">
+        <h6>Ensure Business Continuity</h6>
+        <p>
+          Helps maintain stability by covering major financial losses arising from fire incidents.
+        </p>
+      </div>
+
+      <div class="rb-sec-why-fire__benefit">
+        <h6>Strengthen Compliance</h6>
+        <p>
+          Supports audit, vendor registration, and contract requirements across industries.
+        </p>
+      </div>
+
+      <div class="rb-sec-why-fire__benefit">
+        <h6>Improve Financial Planning</h6>
+        <p>
+          Prevents sudden cash flow disruptions due to unforeseen fire-related losses.
+        </p>
+      </div>
+
+    </div>
+
+    <!--  -->
+
+    <!-- COMPLIANCE -->
+    <div class="rb-sec-why-fire__compliance">
+      <!-- <ul>
+        <li>No claim guarantees</li>
+        <li>Avoid absolute statements</li>
+        <li>Use contextual language: “generally”, “depending on policy”</li>
+        <li>Coverage varies by insurer, risk profile, and add-ons selected</li>
+      </ul> -->
+
+      <div class="rb-sec-why-fire__disclaimer">
+        This information is for educational purposes only. Coverage terms vary based on insurer, policy wording, and underwriting assessment.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- section 4 -->
+
+ <section class="section-what-is-fire" id="what-is-lob">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <h2>What is Fire Insurance?</h2>
+                 <p>Fire Insurance is a commercial insurance policy designed to protect your physical assets—such as buildings, machinery, equipment, stock, raw materials, and office contents—against losses caused by fire and related accidental events. It ensures your business does not suffer a major financial setback due to unexpected fire incidents.</p> 
+               </div>
+            
+            <!-- Definition Section -->
+            <!-- <div class="definition-container">
+                <div class="definition-text">
+                    <p>Fire Insurance is a commercial insurance policy designed to protect your physical assets—such as buildings, machinery, equipment, stock, raw materials, and office contents—against losses caused by fire and related accidental events. It ensures your business does not suffer a major financial setback due to unexpected fire incidents.</p>    
+                </div>
+                
+                <div class="definition-highlight">
+                    <h4>Key Aspects</h4>
+                    <div class="highlight-line">
+                        <strong>Asset Protection:</strong> Safeguards physical business property
+                    </div>
+                    <div class="highlight-line">
+                        <strong>Risk Mitigation:</strong> Reduces financial impact of fire incidents
+                    </div>
+                    <div class="highlight-line">
+                        <strong>Business Continuity:</strong> Supports recovery and restoration efforts
+                    </div>
+                </div>
+            </div> -->
+            
+            <!-- Scope of Coverage -->
+            <div class="scope-container">
+                <!-- <h3>Scope of Coverage</h3> -->
+                
+                <div class="cards-grid">
+                    <!-- Card 1 -->
+                    <div class="scope-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-fire-extinguisher"></i>
+                            </div>
+                            <h4>Primary Protection</h4>
+                        </div>
+                        <p>Covers damage to insured property caused directly by fire.</p>
+                    </div>
+                    
+                    <!-- Card 2 -->
+                    <div class="scope-card">
+                       <div class="card-header">
+                         <div class="card-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h4>Allied Perils</h4>
+                       </div>
+                        <p>Also protects against events commonly associated with fire risk, such as lightning, explosion, implosion, and other specified perils based on the policy chosen.</p>
+                    </div>
+                    
+                    <!-- Card 3 -->
+                    <div class="scope-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <h4>Operational Continuity</h4>
+                        </div>
+                        <p>Provides financial protection that helps the business restore operations and recover from physical loss or damage.</p>
+                    </div>
+                    
+                    <!-- Card 4 -->
+                    <div class="scope-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h4>Customisable Add-Ons</h4>
+                        </div>
+                        <p>Additional optional covers can extend protection depending on business needs (explained later in Add-On Covers section).</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Boundary Clarification -->
+            <div class="boundary-container">
+                <h3>What It Does Not Do (Boundary Clarity)</h3>
+                <ul class="boundary-list">
+                    <li>Fire Insurance does not cover every scenario; it applies only to specified perils listed in the policy.</li>
+                    <li>It does not automatically include business interruption unless added as a specific extension.</li>
+                    <li>It does not replace poor maintenance or negligence-related failures unless explicitly permitted under the policy wording.</li>
+                </ul>
+            </div>
+            
+            <!-- AEO Optimized Summary -->
+            <div class="summary-container">
+                <h4>In One Line</h4>
+                <p>Fire Insurance protects business assets against financial losses caused by fire and related accidental perils.</p>
+            </div>
+            
+            <!-- Micro Disclaimer -->
+             <div class="rb-sec-why-fire__compliance">
+                <div class="rb-sec-why-fire__disclaimer">
+                    This explanation is for educational purposes only. Actual coverage specifics depend on insurer wording, policy terms, endorsements, and underwriting assessment.
+                </div>
+            </div>
+            <!--  -->
+        </div>
+    </section>
+
+    <!-- Section 5: Birbal Insight - Expert Advisory Lens -->
+    <section class="section-birbal-insight" id="birbal_insight">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <!-- <div class="section-label">Expert Advisory Lens</div> -->
+                <h2>Birbal Insight: What Usually Goes Wrong in Fire Insurance</h2>
+                <p class="section-subtitle">Businesses often assume Fire Insurance is straightforward, but in practice, many claims become complicated due to preventable issues. The challenges usually come from incorrect declarations, misunderstood coverage terms, or operational practices that do not align with insurer requirements. RiskBirbal identifies and addresses these blind spots early, so your business remains protected throughout the policy lifecycle.</p>
+            </div>
+            
+            
+            <!-- Common Problem Areas -->
+            <div class="common-problems">
+                <!-- <h3 class="section-title">Common Problem Areas (Practical Insight)</h3> -->
+                
+                <div class="insight-cards">
+                    <!-- Insight 1 -->
+                    <div class="insight-card">
+                        <div class="card-number">1</div>
+                        <div class="card-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h4>Incorrect Asset Valuation (Underinsurance)</h4>
+                        <p>Many businesses declare values based on book value, outdated estimates, or guesswork. During a claim, this leads to proportionate deductions and partial settlements.</p>
+                    </div>
+                    
+                    <!-- Insight 2 -->
+                    <div class="insight-card">
+                        <div class="card-number">2</div>
+                        <div class="card-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h4>Occupancy Mismatch</h4>
+                        <p>Insurers need precise details of how the premises are used. Even small changes in usage—like storage of flammable materials—can affect coverage validity.</p>
+                    </div>
+                    
+                    <!-- Insight 3 -->
+                    <div class="insight-card">
+                        <div class="card-number">3</div>
+                        <div class="card-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <h4>Missing Documentation</h4>
+                        <p>Invoices, photographs, fire safety reports, and maintenance logs are often unavailable when needed, resulting in delays or disputes.</p>
+                    </div>
+                    
+                    <!-- Insight 4 -->
+                    <div class="insight-card">
+                        <div class="card-number">4</div>
+                        <div class="card-icon">
+                            <i class="fas fa-clipboard-check"></i>
+                        </div>
+                        <h4>Non-Compliance with Warranties</h4>
+                        <p>Policies contain mandatory conditions related to fire extinguishers, electrical audits, AMC maintenance, and housekeeping. Non-compliance can weaken claim positions.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- How RiskBirbal Prevents These Issues -->
+            <div class="prevention-section">
+                <h3 class="section-title">How RiskBirbal Prevents These Issues</h3>
+                
+                <div class="prevention-cards">
+                    <!-- Point 1 -->
+                    <div class="prevention-card">
+                        <div class="card-header">
+                            <div class="prevention-icon">
+                            <i class="fas fa-search-dollar"></i>
+                        </div>
+                        <h4>Structured Valuation & Data Validation</h4>
+                        </div>
+                        <p>We verify sums insured using valuation benchmarks, commercial asset categories, and insurer-recognised formats.</p>
+                    </div>
+                    
+                    <!-- Point 2 -->
+                    <div class="prevention-card">
+                        <div class="card-header">
+                            <div class="prevention-icon">
+                            <i class="fas fa-clipboard-list"></i>
+                        </div>
+                        <h4>Occupancy Assessment</h4>
+                        </div>
+                        <p>Our team validates occupancy, fire load, machinery, storage patterns, and operational details to ensure underwriting alignment.</p>
+                    </div>
+                    
+                    <!-- Point 3 -->
+                    <div class="prevention-card">
+                       <div class="card-header">
+                         <div class="prevention-icon">
+                            <i class="fas fa-folder-open"></i>
+                        </div>
+                        <h4>Documentation Framework</h4>
+                       </div>
+                        <p>We provide a pre-loss documentation checklist and store all critical records within our CRM for insurer-ready submissions.</p>
+                    </div>
+                    
+                    <!-- Point 4 -->
+                    <div class="prevention-card">
+                        <div class="card-header">
+                            <div class="prevention-icon">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <h4>Warranty & Compliance Guidance</h4>
+                        </div>
+                        <p>We identify all policy warranties and advise on the operational steps required to comply with them proactively.</p>
+                    </div>
+                </div>
+            </div>
+            <!--  -->
+            
+            <!-- Signature Approach -->
+            <div class="signature-approach">
+                <div class="approach-header">
+                    <div class="approach-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>RiskBirbal Signature Approach</h3>
+                </div>
+                
+                <div class="approach-content">
+                    <p>Our hybrid “Tech + Human” model ensures:</p>
+                    
+                    <div class="hybrid-model">
+                        <div class="hybrid-point">
+                            <h4>RBIQ Data Consistency</h4>
+                            <p>RBIQ checks data consistency before sending RFQs.</p>
+                        </div>
+                        
+                        <div class="hybrid-point">
+                            <h4>Underwriting Intelligence</h4>
+                            <p>Internal underwriting intelligence flags potential problem areas.</p>
+                        </div>
+                        
+                        <div class="hybrid-point">
+                            <h4>Claims Framework</h4>
+                            <p>Claims framework ensures correct documentation is captured early.</p>
+                        </div>
+                        
+                        <div class="hybrid-point">
+                            <h4>Preventive Advisory</h4>
+                            <p>Preventive advisory reduces disputes before they occur.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Micro Disclaimer -->
+            <!-- <div class="disclaimer">
+                <p class="compliance-note">COMPLIANCE NOTE</p>
+                <p>This section is advisory in nature. Actual coverage and claim outcomes depend on insurer policy wording, site conditions, and compliance with warranties. No outcome guarantees may be stated. Insights remain educational with generalised examples only.</p>
+            </div> -->
+             <!-- COMPLIANCE -->
+    <div class="rb-sec-why-fire__compliance">
+
+      <div class="rb-sec-why-fire__disclaimer">
+        This section is advisory in nature. Actual coverage and claim outcomes depend on insurer policy wording, site conditions, and compliance with warranties.
+      </div>
+    </div>
+        </div>
+    </section>
+
+     <!-- Section 6: Coverage Structure - Two Column Layout with Image -->
+    <section class="section-coverage-refined" id="coverage">
+        <div class="container">
+            <!-- Two Column Header Section -->
+            <div class="two-column-header">
+                <!-- Left Content Column -->
+                <div class="content-column">
+                    <!-- <div class="section-label">Coverage Structure</div> -->
+                    <h2>What Does Fire Insurance Cover?</h2>
+                    
+                    <p class="intro-clean">
+                        Fire Insurance provides financial protection to your business by covering damage to insured property arising from fire and specific accidental events. While exact coverage varies by insurer and policy wording, most commercial Fire Insurance policies follow a structured framework that protects key assets, operational components, and allied risks.
+                    </p>
+                </div>
+                
+                <!-- Right Image Column -->
+                <div class="image-column">
+                    <div class="image-container">
+                        <div class="image-content">
+                            <div class="image-icon">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                            <h3>Comprehensive Protection</h3>
+                            <p>Fire Insurance safeguards your business assets against fire and allied perils, ensuring operational continuity and financial stability.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Coverage Structure Cards -->
+             <!--  -->
+            <div class="coverage-structure">
+                <h3 class="section-title">Coverage Structure (Business-Friendly Cards)</h3>
+                
+                <div class="coverage-grid">
+                    <!-- Card 1 -->
+                    <div class="coverage-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h4>Building & Civil Structure</h4>
+                        </div>
+                        <p>Protects your building, interior improvements, walls, roofing, doors, windows, flooring, civil construction, compound wall, security cabin, and similar permanent structures.</p>
+                        <div class="card-hover-line"></div>
+                    </div>
+                    
+                    <!-- Card 2 -->
+                    <div class="coverage-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h4>Plant, Machinery & Equipment</h4>
+                        </div>
+                        <p>Covers machinery, production units, electrical equipment, tools, compressors, generators, and industrial systems damaged due to insured perils.</p>
+                        <div class="card-hover-line"></div>
+                    </div>
+                    
+                    <!-- Card 3 -->
+                    <div class="coverage-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                            <i class="fas fa-boxes"></i>
+                        </div>
+                        <h4>Stock, Raw Materials & Finished Goods</h4>
+                        </div>
+                        <p>Provides protection for stock-in-trade, raw materials, semi-finished goods, finished goods, packaging materials, and inventory stored within insured premises.</p>
+                        <div class="card-hover-line"></div>
+                    </div>
+                    
+                    <!-- Card 4 -->
+                    <div class="coverage-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                            <i class="fas fa-chair"></i>
+                        </div>
+                        <h4>Furniture, Fixtures & Fittings</h4>
+                        </div>
+                        <p>Includes furniture, office fixtures, workstations, shelves, signage, counters, and other movable items used in daily operations.</p>
+                        <div class="card-hover-line"></div>
+                    </div>
+                    
+                    <!-- Card 5 -->
+                    <div class="coverage-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <h4>Electrical Installations & Systems</h4>
+                        </div>
+                        <p>Protects electrical wiring, panels, transformers, motors, and utilities connected to your operations, subject to policy wording.</p>
+                        <div class="card-hover-line"></div>
+                    </div>
+                    
+                    <!-- Card 6 -->
+                    <div class="coverage-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <h4>Fire & Allied Perils</h4>
+                        </div>
+                        <p>Typically includes lightning, explosion, implosion, aircraft damage, impact damage, riot, strike, malicious damage (RSMD), storm, flood, inundation (STFI), and other listed perils.</p>
+                        <div class="card-hover-line"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Extended Protection -->
+            <div class="extended-protection">
+                <h3 class="section-title">Extended Protection (If Applicable)</h3>
+                <p class="intro-text">This area provides optional or conditional extensions depending on insurer offerings:</p>
+                
+                <ul class="protection-list">
+                    <li>
+                        <i class="fas fa-exchange-alt"></i>
+                        <span>Temporary removal of stock</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-fire"></i>
+                        <span>Spontaneous combustion (where applicable)</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-trash-alt"></i>
+                        <span>Debris removal costs</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-user-tie"></i>
+                        <span>Architect, engineer, and surveyor fees</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-chart-line"></i>
+                        <span>Loss minimisation expenses</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-industry"></i>
+                        <span>Start-up perils for factories/workshops</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-arrow-up"></i>
+                        <span>Escalation clause for fluctuating asset values</span>
+                    </li>
+                </ul>
+            </div>
+            
+            <!-- Boundary Clarity -->
+            <div class="boundary-clarity">
+                <h3><i class="fas fa-exclamation-triangle"></i> Boundary Clarity</h3>
+                <p>To avoid misinterpretation, this section must clearly mention;</p>
+                <div class="boundary-points">
+                    <div class="boundary-point">
+                        <i class="fas fa-times"></i>
+                        <p>Coverage applies only to perils listed in the policy.</p>
+                    </div>
+                    <div class="boundary-point">
+                        <i class="fas fa-times"></i>
+                        <p>Business interruption is not automatically included unless added as an extension.</p>
+                    </div>
+                    <div class="boundary-point">
+                        <i class="fas fa-times"></i>
+                        <p>Some perils (e.g., spontaneous combustion, RSMD, STFI) may require explicit inclusion.</p>
+                    </div>
+                    <div class="boundary-point">
+                        <i class="fas fa-times"></i>
+                        <p>Insurer-specific wording governs actual claim eligibility.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Micro Disclaimer -->
+            <!-- <div class="disclaimer">
+                <div class="compliance-note">Compliance Note</div>
+                <p>This coverage summary is for educational purposes only. Actual coverage depends on insurer terms, conditions, and underwriting assessment. Always refer to the specific policy wording for complete details. Do not reference any insurer-specific definitions. Avoid absolute claims ("always covered", "fully protected"). Use indicative phrases: "typically includes", "may cover", "subject to policy".</p>
+            </div> -->
+            <div class="rb-sec-why-fire__compliance">
+                <div class="rb-sec-why-fire__disclaimer">
+                    This coverage summary is for educational purposes only. Actual coverage depends on insurer terms, conditions, and underwriting assessment. Always refer to the specific policy wording for complete details.
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <!-- Section 7: Exclusions & Grey Areas -->
+    <section class="section-exclusions-areas" id="exclusions">
+        <div class="container">
+            <!-- Two Column Header Section -->
+            <div class="two-column-header">
+                <!-- Left Content Column -->
+               <div class="image-column">
+                    <div class="image-container">
+                        <div class="image-content">
+                            <div class="image-icon">
+                                <i class="fas fa-ban"></i>
+                            </div>
+                            <h3>Important Exclusions</h3>
+                            <p>Understanding what's not covered helps prevent claim disputes and ensures proper risk management for your business operations.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Right Image Column -->
+                
+                 <div class="content-column">
+                    <!-- <div class="section-label">Exclusions & Grey Areas</div> -->
+                    <h2>What Fire Insurance Does Not Cover</h2>
+                    <p class="intro-paragraph">
+                        Fire Insurance provides protection against several accidental events, but like all commercial insurance products, it also contains exclusions—specific situations or causes of loss that are not covered. Understanding these exclusions is essential for accurate expectation setting and for ensuring that your business follows the right operational practices.
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Standard Exclusions Section -->
+            <div class="standard-exclusions">
+                <!-- <h3 class="section-title">Standard Exclusions (Clearly Explained)</h3> -->
+                
+                <div class="exclusions-grid">
+                    <!-- Exclusion Card 1 -->
+                    <div class="exclusion-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-user-slash"></i>
+                            </div>
+                            <h4>Willful Negligence or Intentional Acts</h4>
+                        </div>
+                        <p>Losses caused deliberately or due to intentional misconduct are not covered.</p>
+                        <div class="card-hover-line"></div>
+                    </div>
+                    
+                    <!-- Exclusion Card 2 -->
+                    <div class="exclusion-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-radiation"></i>
+                            </div>
+                            <h4>War, Invasion, or Nuclear Risks</h4>
+                        </div>
+                        <p>Any damage arising from war, invasion, hostilities, nuclear reactions, radiation, or contamination is excluded.</p>
+                        <div class="card-hover-line"></div>
+                    </div>
+                    
+                    <!-- Exclusion Card 3 -->
+                    <div class="exclusion-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-hourglass-half"></i>
+                            </div>
+                            <h4>Gradual Deterioration & Wear-and-Tear</h4>
+                        </div>
+                        <p>Damage due to ageing, gradual deterioration, corrosion, or normal wear-and-tear is not covered.</p>
+                        <div class="card-hover-line"></div>
+                    </div>
+                    
+                    <!-- Exclusion Card 4 -->
+                    <div class="exclusion-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h4>Mechanical or Electrical Breakdown</h4>
+                        </div>
+                        <p>Breakdowns not caused by fire or insured perils are excluded unless policy wording specifies otherwise.</p>
+                        <div class="card-hover-line"></div>
+                    </div>
+                    
+                    <!-- Exclusion Card 5 -->
+                    <div class="exclusion-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-thermometer-half"></i>
+                            </div>
+                            <h4>Small Internal Fires (Unless Specified)</h4>
+                        </div>
+                        <p>Some policies exclude damage without flames—like overheating without ignition—unless explicitly covered.</p>
+                        <div class="card-hover-line"></div>
+                    </div>
+                    
+                    <!-- Exclusion Card 6 -->
+                    <div class="exclusion-card">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-flask"></i>
+                            </div>
+                            <h4>Unauthorized Storage of Hazardous Goods</h4>
+                        </div>
+                        <p>If hazardous materials are stored beyond permissible limits without declaration, claims may be affected.</p>
+                        <div class="card-hover-line"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Grey Areas Section -->
+            <div class="grey-areas">
+                <div class="section-header">
+                    <div class="warning-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <h3>Grey Areas (Common Dispute Zones)</h3>
+                </div>
+                <p class="intro-text">These areas often lead to disagreements during claims due to unclear documentation or operational gaps. RiskBirbal highlights them upfront to avoid future issues.</p>
+                
+                <div class="grey-areas-grid">
+                    <!-- Grey Area 1 -->
+                    <div class="grey-area-card">
+                        <div class="card-number">1</div>
+                        <h4>Underinsurance</h4>
+                        <p>If declared asset values are lower than actual values, insurers apply proportionate deductions during claims.</p>
+                    </div>
+                    
+                    <!-- Grey Area 2 -->
+                    <div class="grey-area-card">
+                        <div class="card-number">2</div>
+                        <h4>Non-Compliance with Policy Warranties</h4>
+                        <p>Failure to maintain fire extinguishers, AMC of equipment, electrical safety audits, or housekeeping standards can impact claim validity.</p>
+                    </div>
+                    
+                    <!-- Grey Area 3 -->
+                    <div class="grey-area-card">
+                        <div class="card-number">3</div>
+                        <h4>Unreported Occupancy Changes</h4>
+                        <p>Any change in how the premises is used—such as adding combustible storage—must be declared. Otherwise, claims may be questioned.</p>
+                    </div>
+                    
+                    <!-- Grey Area 4 -->
+                    <div class="grey-area-card">
+                        <div class="card-number">4</div>
+                        <h4>Incomplete Documentation</h4>
+                        <p>Lack of invoices, maintenance records, or proof of ownership can lead to claim delays or partial settlements.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- RiskBirbal Advisory Section -->
+            <div class="advisory-section">
+                <div class="section-header">
+                    <div class="advisory-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <h3>RiskBirbal Advisory Value</h3>
+                </div>
+                <p>RiskBirbal proactively identifies exclusions and grey areas during the buying stage to protect clients from future disputes. Our ecosystem ensures:</p>
+                
+                <div class="advisory-points">
+                    <div class="advisory-point">
+                        <p>Proper documentation is captured early</p>
+                        <!-- <p>Essential documentation is captured early in the process, ensuring complete records for claims submission.</p> -->
+                    </div>
+                    <div class="advisory-point">
+                        <p>Warranties are explained clearly</p>
+                        <!-- <p>All policy warranties are explained clearly to ensure operational compliance and claim validity.</p> -->
+                    </div>
+                    <div class="advisory-point">
+                        <p>Data inconsistencies are flagged via RBIQ</p>
+                        <!-- <p>RBIQ system flags data inconsistencies before policy issuance, preventing underinsurance issues.</p> -->
+                    </div>
+                    <div class="advisory-point">
+                        <p>Occupancy assessments reduce underwriting surprises</p>
+                        <!-- <p>Thorough occupancy assessments reduce underwriting surprises and ensure proper coverage alignment.</p> -->
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Boundary Clarity Section -->
+            <div class="boundary-clarity">
+                <h3><i class="fas fa-info-circle"></i> Boundary Clarity</h3>
+                <p>Be explicit but neutral:</p>
+                <div class="boundary-points">
+                    <div class="boundary-point">
+                        <i class="fas fa-check"></i>
+                        <p>These exclusions are standard industry practices.</p>
+                    </div>
+                    <div class="boundary-point">
+                        <i class="fas fa-check"></i>
+                        <p>Final applicability depends on insurer policy wording.</p>
+                    </div>
+                    <div class="boundary-point">
+                        <i class="fas fa-check"></i>
+                        <p>Add-ons may override certain exclusions if purchased.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Micro Disclaimer -->
+             
+            <div class="rb-sec-why-fire__compliance">
+                <div class="rb-sec-why-fire__disclaimer">
+                    This exclusion summary is for educational purposes only. Actual exclusions depend on insurer terms, policy wording, and underwriting requirements. Always refer to the insurer-issued document for full exclusions.
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <!-- Section 8: Add-On Covers & Extensions - Professional Vertical Layout -->
+    <section class="section-addon-covers-vertical" id="add-Ons">
+        <div class="container">
+            <!-- Section Header -->
+            <!-- <div class="section-header">
+                <div class="section-label">Add-On Covers & Extensions</div>
+                <h2>Enhance Your Protection With Add-On Covers</h2>
+                <p class="section-subtitle">Customize your insurance coverage with targeted extensions for comprehensive protection</p>
+            </div>
+            
+            <div class="intro-paragraph">
+                Fire Insurance can be strengthened using optional add-ons that address specific operational risks, regulatory requirements, and exposure patterns. These add-ons ensure that your coverage aligns with real-world business needs, not just basic policy requirements.
+            </div> -->
+
+
+            <div class="two-column-header">
+                <!-- Left Content Column -->
+                <div class="content-column">
+                    <!-- <div class="section-label"> Add-On Covers & Extensions</div> -->
+                    <h2>Enhance Your Protection With Add-On Covers</h2>
+                    <p class="intro-paragraph">
+                        Fire Insurance can be strengthened using optional add-ons that address specific operational risks, regulatory requirements, and exposure patterns. These add-ons ensure that your coverage aligns with real-world business needs, not just basic policy requirements.
+                    </p>
+                </div>
+                
+                <!-- Right Image Column -->
+
+                <div class="image-column">
+                    <div class="image-container">
+                        <div class="image-content">
+                            <div class="image-icon">
+                                <i class="fas fa-ban"></i>
+                            </div>
+                            <h3>Important Exclusions</h3>
+                            <p>Understanding what's not covered helps prevent claim disputes and ensures proper risk management for your business operations.</p>
+                        </div>
+                    </div>
+                </div>
+
+                </div>
+                
+                
+
+            
+            <!-- Vertical Categories Layout -->
+            <div class="vertical-categories">
+                <!-- Category 1: Business Continuity Add-Ons -->
+                <div class="category-container category-1">
+                    <div class="category-header">
+                        <div class="category-icon-container">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <h3>Business Continuity Add-Ons</h3>
+                    </div>
+                    <!-- <p class="category-description">Protect your business operations and financial stability during recovery periods after fire incidents.</p> -->
+
+                    <div class="addon-grid">
+                        <!-- Add-On 1 -->
+                        <div class="addon-card">
+                            <div class="card-header">
+                                <div class="card-icon">
+                                    <i class="fas fa-business-time"></i>
+                                </div>
+                                <h4>Business Interruption (Loss of Profit)</h4>
+                            </div>
+                            <p>Covers loss of revenue or profit arising from downtime after a fire incident. Helps maintain cash flow and operational stability.</p>
+                            <!-- <div class="card-tag">Essential Coverage</div> -->
+                            <div class="card-hover-line"></div>
+                        </div>
+                        
+                        <!-- Add-On 2 -->
+                        <div class="addon-card">
+                            <div class="card-header">
+                                <div class="card-icon">
+                                    <i class="fas fa-tools"></i>
+                                </div>
+                                <h4>Increased Cost of Working (ICOW)</h4>
+                            </div>
+                            <p>Covers additional expenses required to temporarily restart operations—such as renting machinery, shifting production, or outsourcing work.</p>
+                            <!-- <div class="card-tag">Operational Support</div> -->
+                            <div class="card-hover-line"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Category 2: Catastrophe & Special Risk Add-Ons -->
+                <div class="category-container category-2">
+                    <div class="category-header">
+                        <div class="category-icon-container">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <h3>Catastrophe & Special Risk Add-Ons</h3>
+                    </div>
+                    <!-- <p class="category-description">Extended protection against natural disasters and specialized risks beyond standard fire coverage.</p> -->
+                    
+                    <div class="addon-grid">
+                        <!-- Add-On 3 -->
+                        <div class="addon-card">
+                            <div class="card-header">
+                                <div class="card-icon">
+                                    <i class="fas fa-cloud-showers-heavy"></i>
+                                </div>
+                                <h4>STFI (Storm, Tempest, Flood, Inundation)</h4>
+                            </div>
+                            <p>Provides coverage against natural calamities causing major damage to insured property.</p>
+                            <!-- <div class="card-tag">Natural Disaster</div> -->
+                            <div class="card-hover-line"></div>
+                        </div>
+                        
+                        <!-- Add-On 4 -->
+                        <div class="addon-card">
+                            <div class="card-header">
+                                <div class="card-icon">
+                                    <i class="fas fa-mountain"></i>
+                                </div>
+                                <h4>Earthquake Cover</h4>
+                            </div>
+                            <p>Protects structures and assets from earthquake-related damage, especially important for high-risk seismic zones.</p>
+                            <!-- <div class="card-tag">Seismic Protection</div> -->
+                            <div class="card-hover-line"></div>
+                        </div>
+                        
+                        <!-- Add-On 5 -->
+                        <div class="addon-card">
+                            <div class="card-header">
+                                <div class="card-icon">
+                                    <i class="fas fa-fire"></i>
+                                </div>
+                                <h4>Spontaneous Combustion (If Applicable)</h4>
+                            </div>
+                            <p>Provides protection against fire caused by self-heating or chemical reactions in materials like coal, waste, or chemicals.</p>
+                            <!-- <div class="card-tag">Specialized Risk</div> -->
+                            <div class="card-hover-line"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Category 3: Operational & Process-Related Add-Ons -->
+                <div class="category-container category-3">
+                    <div class="category-header">
+                        <div class="category-icon-container">
+                            <i class="fas fa-cogs"></i>
+                        </div>
+                        <h3>Operational & Process-Related Add-Ons</h3>
+                    </div>
+                    <!-- <p class="category-description">Enhancements for operational flexibility, professional support, and coverage expansion.</p> -->
+                    
+                    <div class="addon-grid">
+                        <!-- Add-On 6 -->
+                        <div class="addon-card">
+                            <div class="card-header">
+                                <div class="card-icon">
+                                    <i class="fas fa-chart-bar"></i>
+                                </div>
+                                <h4>Escalation Clause</h4>
+                            </div>
+                            <p>Allows a percentage increase in the sum insured to account for fluctuating asset values during the policy term.</p>
+                            <!-- <div class="card-tag">Value Adjustment</div> -->
+                            <div class="card-hover-line"></div>
+                        </div>
+                        
+                        <!-- Add-On 7 -->
+                        <div class="addon-card">
+                            <div class="card-header">
+                                <div class="card-icon">
+                                    <i class="fas fa-user-tie"></i>
+                                </div>
+                                <h4>Architect, Surveyor & Engineer Fees</h4>
+                            </div>
+                            <p>Covers professional fees incurred during reconstruction or repairs after a fire incident.</p>
+                            <!-- <div class="card-tag">Professional Fees</div> -->
+                            <div class="card-hover-line"></div>
+                        </div>
+                        
+                        <!-- Add-On 8 -->
+                        <div class="addon-card">
+                            <div class="card-header">
+                                <div class="card-icon">
+                                    <i class="fas fa-trash-alt"></i>
+                                </div>
+                                <h4>Debris Removal Costs</h4>
+                            </div>
+                            <p>Covers expenses for clearing debris after loss events, often underestimated by businesses.</p>
+                            <!-- <div class="card-tag">Cleanup Coverage</div> -->
+                            <div class="card-hover-line"></div>
+                        </div>
+                        
+                        <!-- Add-On 9 -->
+                        <div class="addon-card">
+                            <div class="card-header">
+                                <div class="card-icon">
+                                    <i class="fas fa-plus-square"></i>
+                                </div>
+                                <h4>Omission to Insure</h4>
+                            </div>
+                            <p>Covers newly acquired or newly added properties during the policy term, subject to limits.</p>
+                            <!-- <div class="card-tag">Expansion Coverage</div> -->
+                            <div class="card-hover-line"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Category 4: Stock & Storage-Related Add-Ons -->
+                <div class="category-container category-4">
+                    <div class="category-header">
+                        <div class="category-icon-container">
+                            <i class="fas fa-boxes"></i>
+                        </div>
+                        <h3>Stock & Storage-Related Add-Ons</h3>
+                    </div>
+                    <!-- <p class="category-description">Specialized coverage for inventory management, storage flexibility, and value fluctuations.</p> -->
+                    
+                    <div class="addon-grid">
+                        <!-- Add-On 10 -->
+                        <div class="addon-card">
+                            <div class="card-header">
+                                <div class="card-icon">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                                <h4>Temporary Removal of Stocks</h4>
+                            </div>
+                            <p>Covers stock temporarily moved to another location for operational purposes.</p>
+                            <!-- <div class="card-tag">Temporary Relocation</div> -->
+                            <div class="card-hover-line"></div>
+                        </div>
+                        
+                        <!-- Add-On 11 -->
+                        <div class="addon-card">
+                            <div class="card-header">
+                                <div class="card-icon">
+                                    <i class="fas fa-warehouse"></i>
+                                </div>
+                                <h4>Floater Cover</h4>
+                            </div>
+                            <p>Provides a single sum insured for stocks stored across multiple locations (location must be declared).</p>
+                            <!-- <div class="card-tag">Multi-Location</div> -->
+                            <div class="card-hover-line"></div>
+                        </div>
+                        
+                        <!-- Add-On 12 -->
+                        <div class="addon-card">
+                            <div class="card-header">
+                                <div class="card-icon">
+                                    <i class="fas fa-file-invoice-dollar"></i>
+                                </div>
+                                <h4>Declaration Policy (For Fluctuating Stock)</h4>
+                            </div>
+                            <p>Enables monthly declaration of stock values to avoid underinsurance or overcharging.</p>
+                            <!-- <div class="card-tag">Value Declaration</div> -->
+                            <div class="card-hover-line"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Advisory Guidance Section -->
+            <div class="advisory-guidance">
+                <h3><i class="fas fa-lightbulb"></i> When Do These Add-Ons Matter? (Advisory Guidance)</h3>
+                <p>This block should educate businesses using simple, scenario-driven examples:</p>
+                <div class="guidance-grid">
+                    <div class="guidance-point">
+                        <div class="point-icon">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <div class="point-content">
+                            <!-- <h4>Continuous Production Operations</h4> -->
+                            <p>If your business depends on uninterrupted production → Business Interruption is essential.</p>
+                        </div>
+                    </div>
+                    <div class="guidance-point">
+                        <div class="point-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="point-content">
+                            <!-- <h4>Fluctuating Asset Values</h4> -->
+                            <p>If your machinery or stock values change frequently → Escalation or Declaration cover helps.</p>
+                        </div>
+                    </div>
+                    <div class="guidance-point">
+                        <div class="point-icon">
+                            <i class="fas fa-water"></i>
+                        </div>
+                        <div class="point-content">
+                            <!-- <h4>High-Risk Geographic Areas</h4> -->
+                            <p>If you operate in coastal or high-rainfall areas → STFI cover becomes critical.</p>
+                        </div>
+                    </div>
+                    <div class="guidance-point">
+                        <div class="point-icon">
+                            <i class="fas fa-flask"></i>
+                        </div>
+                        <div class="point-content">
+                            <!-- <h4>Hazardous Materials Handling</h4> -->
+                            <p>If you handle flammable or heat-sensitive materials → Spontaneous Combustion is important.</p>
+                        </div>
+                    </div>
+                    <div class="guidance-point">
+                        <div class="point-icon">
+                            <i class="fas fa-map-marked-alt"></i>
+                        </div>
+                        <div class="point-content">
+                            <!-- <h4>Distributed Storage Operations</h4> -->
+                            <p>If you store stock across multiple warehouses → Floater cover ensures better protection.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- RiskBirbal Advisory Section -->
+            <div class="advisory-section">
+                <div class="section-header">
+                    <div class="advisory-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>RiskBirbal Advisory Value</h3>
+                </div>
+                <!-- <p>RiskBirbal's ecosystem analyses multiple data points to provide intelligent, personalized add-on recommendations tailored to your specific business needs and risk profile.</p> -->
+                
+                <ul class="analysis-list">
+                    <li>
+                        <i class="fas fa-industry"></i>
+                        <span>Industry Type</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-building"></i>
+                        <span>Occupancy</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-chart-pie"></i>
+                        <span>Asset Patterns</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Geographic Risk</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-file-medical"></i>
+                        <span>Past Claims</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-balance-scale"></i>
+                        <span>Regulatory Requirements</span>
+                    </li>
+                    <li>
+                        <i class="fas fa-handshake"></i>
+                        <span>Supplier/Contractual Obligations</span>
+                    </li>
+                    
+                </ul>
+                <p>Based on this, RBIQ suggests relevant add-ons automatically during the quotation journey.</p>
+            </div>
+            
+            <!-- Micro Disclaimer -->
+            <!-- <div class="disclaimer">
+                <div class="compliance-note">
+                    <i class="fas fa-info-circle"></i>
+                    <span>Compliance Note</span>
+                </div>
+                <p>This information is for educational purposes only. Add-on availability, definitions, and terms vary by insurer, underwriting guidelines, and policy wording. Do not present add-ons as mandatory. Avoid promising add-on availability (it varies by insurer). Use conditional language ("may include", "if applicable", "subject to approval").</p>
+            </div> -->
+            <div class="rb-sec-why-fire__compliance rb-sec-why-fire__compliance_border">
+                <div class="rb-sec-why-fire__disclaimer">
+                    This information is for educational purposes only. Add-on availability, definitions, and terms vary by insurer, underwriting guidelines, and policy wording.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 9: Who Should Buy This Insurance? -->
+    <section class="section-who-should-buy" id="by_this_insurance">
+        <div class="container">
+            <!-- Hero Layout: Left Content + Right Image -->
+            <div class="hero-layout">
+                <!-- Left Content -->
+                <div class="hero-content">
+                    <!-- <div class="section-label">Who Should Consider</div> -->
+                    <h2>Who Should Consider <span>Fire Insurance?</span></h2>
+                    
+                    <p class="intro-text">
+                        Fire Insurance is essential for any organisation that owns, operates, stores, or manages physical assets. Whether you operate from a commercial office, industrial site, warehouse, or retail outlet, Fire Insurance protects your business against financial loss caused by fire and related accidental events.
+                    </p>
+                    
+                    <!-- <ul class="key-points">
+                        <li>
+                            <i class="fas fa-industry"></i>
+                            <span>Identify if Fire Insurance fits your industry, operational setup, and asset profile</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-check-circle"></i>
+                            <span>Self-qualification support for decision-makers with minimal effort</span>
+                        </li>
+                        <li>
+                            <i class="fas fa-balance-scale"></i>
+                            <span>Clarify operational triggers and compliance scenarios</span>
+                        </li>
+                    </ul> -->
+                </div>
+                
+                <!-- Right Image -->
+                <div class="hero-image">
+                    <div class="main-image-container">
+                        <div class="main-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-building-shield"></i>
+                                <p>Fire Insurance Protection Visual</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Stats Below Image -->
+                        <!-- <div class="image-stats">
+                            <div class="stat-box">
+                                <div class="stat-value">95%</div>
+                                <div class="stat-label">Businesses Need</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-value">6</div>
+                                <div class="stat-label">Key Industries</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-value">5</div>
+                                <div class="stat-label">Critical Triggers</div>
+                            </div>
+                        </div> -->
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Main Content Sections -->
+            <div class="main-content-sections">
+                <!-- Business Categories Section -->
+                <div class="categories-section">
+                    <div class="section-title">
+                        <div class="title-icon">
+                            <i class="fas fa-list-check"></i>
+                        </div>
+                        <h2>Business Categories That Require Fire Insurance</h2>
+                    </div>
+                    
+                    <div class="categories-grid">
+                        <!-- Category 1 -->
+                        <div class="category-card-enhanced">
+                            <div class="card-number">01</div>
+                            <div class="card-icon">
+                                <i class="fas fa-industry"></i>
+                            </div>
+                            <h3>Manufacturing Units & Industrial Plants</h3>
+                            <p>Any facility using machinery, electrical equipment, or production lines requires protection due to higher fire exposure.</p>
+                            <!-- <div class="card-tag">High Risk Category</div> -->
+                        </div>
+                        
+                        <!-- Category 2 -->
+                        <div class="category-card-enhanced">
+                            <div class="card-number">02</div>
+                            <div class="card-icon">
+                                <i class="fas fa-warehouse"></i>
+                            </div>
+                            <h3>Warehouses & Logistics Facilities</h3>
+                            <p>Locations storing raw materials, finished goods, or packaging materials are highly vulnerable to fire-related losses.</p>
+                            <!-- <div class="card-tag">Storage Intensive</div> -->
+                        </div>
+                        
+                        <!-- Category 3 -->
+                        <div class="category-card-enhanced">
+                            <div class="card-number">03</div>
+                            <div class="card-icon">
+                                <i class="fas fa-store"></i>
+                            </div>
+                            <h3>Retail Stores & Showrooms</h3>
+                            <p>Outlets with display stock, electronics, fixtures, and interior fittings benefit from comprehensive fire protection.</p>
+                            <!-- <div class="card-tag">Public Access</div> -->
+                        </div>
+                        
+                        <!-- Category 4 -->
+                        <div class="category-card-enhanced">
+                            <div class="card-number">04</div>
+                            <div class="card-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <h3>Corporate Offices</h3>
+                            <p>Office properties with IT infrastructure, communication systems, documents, and interior assets require fire coverage.</p>
+                            <!-- <div class="card-tag">Business Critical</div> -->
+                        </div>
+                        
+                        <!-- Category 5 -->
+                        <div class="category-card-enhanced">
+                            <div class="card-number">05</div>
+                            <div class="card-icon">
+                                <i class="fas fa-utensils"></i>
+                            </div>
+                            <h3>Hospitality & Food Service</h3>
+                            <p>Hotels, restaurants, bakeries, and cloud kitchens face higher fire risks due to electrical loads and heating equipment.</p>
+                            <!-- <div class="card-tag">High Temperature</div> -->
+                        </div>
+                        
+                        <!-- Category 6 -->
+                        <div class="category-card-enhanced">
+                            <div class="card-number">06</div>
+                            <div class="card-icon">
+                                <i class="fas fa-briefcase"></i>
+                            </div>
+                            <h3>Small Businesses & SMEs</h3>
+                            <p>Any small business relying on physical property (stock, equipment, shop, workshop) benefits from financial protection.</p>
+                            <!-- <div class="card-tag">Financial Security</div> -->
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Triggers & Scenarios Grid -->
+                <div class="triggers-scenarios-grid">
+                    <!-- Triggers Column -->
+                    <div class="triggers-column">
+                        <div class="column-header">
+                            <div class="header-icon">
+                                <i class="fas fa-exclamation-triangle"></i>
+                            </div>
+                            <h3>Operational Triggers Where Fire Insurance Is Critical</h3>
+                        </div>
+                        
+                        <ul class="triggers-list">
+                            <li>
+                                <i class="fas fa-building"></i>
+                                <span>If you own or lease a commercial or industrial property</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-boxes"></i>
+                                <span>If your business relies on stock or raw material that can be damaged by fire</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-cogs"></i>
+                                <span>If you have machinery or equipment essential for operations</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-file-contract"></i>
+                                <span>If contracts, vendors, landlords, or lenders require Fire Insurance for compliance</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-clock"></i>
+                                <span> If your business cannot afford operational downtime due to a fire incident</span>
+                            </li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Scenarios Column -->
+                    <div class="scenarios-column">
+                        <div class="column-header">
+                            <div class="header-icon">
+                                <i class="fas fa-file-signature"></i>
+                            </div>
+                            <h3>Special Scenarios Where Fire Insurance Becomes Mandatory</h3>
+                        </div>
+                        
+                        <ul class="scenarios-list">
+                            <li>
+                                <i class="fas fa-file-invoice-dollar"></i>
+                                <span>Loan-funded properties</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-certificate"></i>
+                                <span>Industrial units requiring fire NOC</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-handshake"></i>
+                                <span>MNC vendor registration processes</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-file-alt"></i>
+                                <span>Commercial rental agreements</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-landmark"></i>
+                                <span>Government or enterprise onboarding documentation</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <!-- RiskBirbal Advisory Section -->
+                <div class="advisory-section-enhanced">
+                    <div class="advisory-header">
+                        <div class="advisory-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>RiskBirbal Advisory Value</h3>
+                    </div>
+                    
+                    <p class="advisory-description">
+                        RiskBirbal guides businesses in understanding whether Fire Insurance is essential for their operations by evaluating:
+                    </p>
+                    
+                    <div class="advisory-grid">
+                        <div class="advisory-point">
+                            <div class="point-icon">
+                                <i class="fas fa-industry"></i>
+                            </div>
+                            <span>Industry Type</span>
+                        </div>
+                        <div class="advisory-point">
+                            <div class="point-icon">
+                                <i class="fas fa-fire"></i>
+                            </div>
+                            <span>Fire Load</span>
+                        </div>
+                        <div class="advisory-point">
+                            <div class="point-icon">
+                                <i class="fas fa-boxes-stacked"></i>
+                            </div>
+                            <span>Asset Size</span>
+                        </div>
+                        <div class="advisory-point">
+                            <div class="point-icon">
+                                <i class="fas fa-building"></i>
+                            </div>
+                            <span>Occupancy Pattern</span>
+                        </div>
+                        <div class="advisory-point">
+                            <div class="point-icon">
+                                <i class="fas fa-balance-scale"></i>
+                            </div>
+                            <span>Compliance Requirements</span>
+                        </div>
+                        <div class="advisory-point">
+                            <div class="point-icon">
+                                <i class="fas fa-handshake"></i>
+                            </div>
+                            <span>Contractual Obligations</span>
+                        </div>
+                        <div class="advisory-point">
+                            <div class="point-icon">
+                                <i class="fas fa-redo"></i>
+                            </div>
+                            <span>Business continuity dependencies</span>
+                        </div>
+                        <!-- <div class="advisory-point">
+                            <div class="point-icon">
+                                <i class="fas fa-robot"></i>
+                            </div>
+                            <span>RBIQ Automated Recommendations</span>
+                        </div> -->
+                    </div>
+                    
+                    <p class="advisory-description">
+                        The RBIQ engine uses these inputs to highlight whether Fire Insurance is critical, recommended, or optional.
+                    </p>
+                </div>
+            </div>
+            
+        <div class="rb-sec-why-fire__compliance rb-sec-why-fire__compliance_border">
+                <div class="rb-sec-why-fire__disclaimer">
+                    This information is for educational purposes only. Add-on availability, definitions, and terms vary by insurer, underwriting guidelines, and policy wording.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 10: How It Works -->
+    <section class="section-how-it-works" id="how_it_works">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header">
+                <!-- <div class="section-label">Process Flow</div> -->
+                <h1 class="section-title">How Fire Insurance Works With RiskBirbal</h1>
+                <p class="section-subtitle">
+                    Buying Fire Insurance for your business becomes simple and structured with the RiskBirbal ecosystem. Our process blends intelligent automation with experienced advisory support, ensuring that you receive accurate proposals, guidance, and lifecycle assistance from start to finish.
+                </p>
+            </div>
+            
+            <!-- Process Flow Steps -->
+            <div class="process-flow-section">
+                <!-- Horizontal Stepper -->
+                <div class="process-steps">
+                    <!-- Step 1 -->
+                    <div class="step-item">
+                        <div class="step-circle">
+                            <div class="step-number">1</div>
+                        </div>
+                        <div class="step-content">
+                            <h3 class="step-title">Share Basic Details</h3>
+                            <p class="step-description">
+                                Provide essential information—property type, asset category, and contact number—to initiate the journey.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="step-item">
+                        <div class="step-circle">
+                            <div class="step-number">2</div>
+                        </div>
+                        <div class="step-content">
+                            <h3 class="step-title">Proceed to the Fire Product Variant Selection Page</h3>
+                            <p class="step-description">
+                                You will move to the next page where you can choose the appropriate policy structure (BSUS, BLUS, IAR, or other variants).
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div class="step-item">
+                        <div class="step-circle">
+                            <div class="step-number">3</div>
+                        </div>
+                        <div class="step-content">
+                            <h3 class="step-title">RBIQ Prepares a Structured RFQ</h3>
+                            <p class="step-description">
+                                Our intelligent engine validates your inputs and generates an insurer-ready RFQ that meets underwriting standards.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4 -->
+                    <div class="step-item">
+                        <div class="step-circle">
+                            <div class="step-number">4</div>
+                        </div>
+                        <div class="step-content">
+                            <h3 class="step-title">Insurers Review and Respond</h3>
+                            <p class="step-description">
+                                Insurers receive a clean, consistent, and complete RFQ, helping them respond faster with structured proposals.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 5 -->
+                    <div class="step-item">
+                        <div class="step-circle">
+                            <div class="step-number">5</div>
+                        </div>
+                        <div class="step-content">
+                            <h3 class="step-title">Expert Comparison & Advisory</h3>
+                            <p class="step-description">
+                                RiskBirbal evaluates insurer quotations, identifies coverage gaps, and prepares a clear comparison with recommendations.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 6 -->
+                    <div class="step-item">
+                        <div class="step-circle">
+                            <div class="step-number">6</div>
+                        </div>
+                        <div class="step-content">
+                            <h3 class="step-title">Finalisation & Policy Issuance</h3>
+                            <p class="step-description">
+                                Once you choose a proposal, we coordinate issuance, compliance checks, endorsements, and onboarding into Portfolio CRM.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Post-Purchase Support -->
+            <div class="support-section">
+                <h2 class="support-title">Post-Purchase Support</h2>
+                
+                <div class="support-grid">
+                    <!-- Support 1 -->
+                    <div class="support-card">
+                        <div class="card-header">
+                            <div class="support-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <h3>Claims Support</h3>
+                        </div>
+                        <p>
+                            We help with documentation, survey coordination, and insurer communication during claims.
+                        </p>
+                    </div>
+                    
+                    <!-- Support 2 -->
+                    <div class="support-card">
+                        <div class="card-header">
+                            <div class="support-icon">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <h3>Renewal Intelligence</h3>
+                        </div>
+                        <p>
+                            Portfolio CRM tracks renewals, claims, and improvements for better outcomes each year.
+                        </p>
+                    </div>
+                    
+                    <!-- Support 3 -->
+                    <div class="support-card">
+                        <div class="card-header">
+                            <div class="support-icon">
+                            <i class="fas fa-folder-open"></i>
+                        </div>
+                        <h3>Documentation Management</h3>
+                        </div>
+                        <p>
+                            Policies, endorsements, invoices, and compliance documents are securely maintained.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Buying Flow Positioning -->
+            <div class="flow-positioning">
+                <div class="flow-header">
+                    <div class="flow-icon">
+                        <i class="fas fa-route"></i>
+                    </div>
+                    <h3>Buying Flow Positioning</h3>
+                </div>
+                
+                <div class="flow-content">
+                    <div class="flow-text">
+                        <p>
+                            This section must clearly show that the full coverage-selection process continues on the next page.
+                        </p>
+                        
+                        <div class="flow-note">
+                            <p>
+                                <i class="fas fa-external-link-alt"></i>
+                                <span>You will continue the coverage selection and quotation process on the next page.</span>
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="flow-visual">
+                        <i class="fas fa-arrow-right"></i>
+                        <p>Continue to Fire Product Variant Selection Page</p>
+                    </div>
+                </div>
+            </div>
+            <div class="rb-sec-why-fire__compliance rb-sec-why-fire__compliance_border">
+                <div class="rb-sec-why-fire__disclaimer">
+                    This process overview is for educational purposes. Actual steps may vary based on insurer requirements, underwriting assessment, and regulatory guidelines.
+                </div>
+            </div>
+            
+            <!-- Compliance Notes -->
+            <!-- <div class="compliance-section">
+                <div class="compliance-title">
+                    <div class="compliance-icon">
+                        <i class="fas fa-balance-scale"></i>
+                    </div>
+                    <h3>Compliance Notes</h3>
+                </div>
+                
+                <div class="compliance-points">
+                    <div class="compliance-point">
+                        <h4><i class="fas fa-ban"></i> Avoid Guarantees</h4>
+                        <p>Avoid guaranteeing timelines or approvals. Always use generalised educational language.</p>
+                    </div>
+                    
+                    <div class="compliance-point">
+                        <h4><i class="fas fa-exclamation-triangle"></i> Respect Boundaries</h4>
+                        <p>Avoid terms like "best price", "fastest claim". Respect insurer-specific regulatory boundaries.</p>
+                    </div>
+                </div>
+            </div> -->
+            
+            <!-- Micro Disclaimer -->
+            <!-- <div class="micro-disclaimer">
+                <div class="disclaimer-label">
+                    <div class="disclaimer-icon">
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <h4>Important Note</h4>
+                </div>
+                <p>
+                    This process overview is for educational purposes. Actual steps may vary based on insurer requirements, 
+                    underwriting assessment, and regulatory guidelines.
+                </p>
+            </div> -->
+        </div>
+    </section>
+
+     <!-- Compact Section 11: Claims Support -->
+    <section class="compact-claims-section" id="claims_support">
+        <div class="container">
+            <!-- Compact Header -->
+            <div class="compact-header">
+                <!-- <div class="compact-badge">Claims Support & Readiness</div> -->
+                <h1 class="compact-title">Claims Support & Claim Readiness With RiskBirbal</h1>
+                
+                <p class="compact-intro">
+                   A fire incident impacts not only property but also operations, commitments, and financial stability. At RiskBirbal, our claims support framework ensures that you receive structured assistance, complete documentation guidance, and transparent coordination throughout the claim process. While the final claim decision always rests with the insurer, our role is to ensure that your case is presented professionally and accurately.
+                </p>
+            </div>
+            
+            <!-- First 24 Hours - Quick Actions -->
+            <div class="quick-actions">
+                <div class="section-label">
+                    <i class="fas fa-clock"></i>
+                    <span>What To Do In The First 24 Hours</span>
+                </div>
+                <div class="action-grid">
+                    <div class="action-card">
+                        <div class="card-header">
+                            <div class="action-number">1</div>
+                            <h4>Ensure Safety & Containment</h4>
+                        </div>
+                        <p>Prioritise employee safety, call emergency responders if needed, and prevent further damage where safely possible.</p>
+                    </div>
+                    <div class="action-card">
+                        <div class="card-header">
+                            <div class="action-number">2</div>
+                        <h4>Notify RiskBirbal Claims Desk  </h4>
+                        </div>
+                        <p>Share basic incident details so our team can assess the situation and initiate documentation steps.</p>
+                    </div>
+                    <div class="action-card">
+                        <div class="card-header">
+                            <div class="action-number">3</div>
+                        <h4>Inform the Insurer Immediately</h4>
+                        </div>
+                        <p>Prompt notification is critical to avoid delays or disputes.</p>
+                    </div>
+                    <div class="action-card">
+                        <div class="card-header">
+                            <div class="action-number">4</div>
+                        <h4>Preserve Evidence</h4>
+                        </div>
+                        <p>Do not dispose of damaged materials or disturb the site until the surveyor arrives unless legally required.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Combined Section: Documents + Support -->
+            <div class="combined-section">
+                <!-- Documents Panel -->
+                <div class="documents-panel">
+                    <div class="panel-header">
+                        <i class="fas fa-file-alt"></i>
+                        <h3>Documents Typically Required</h3>
+                    </div>
+                    <ul class="documents-list">
+                        <li><i class="fas fa-file-contract"></i><span>Policy copy</span></li>
+                        <li><i class="fas fa-receipt"></i><span>Invoice copies for damaged assets</span></li>
+                        <li><i class="fas fa-tools"></i><span>Repair/replacement estimates</span></li>
+                        <li><i class="fas fa-boxes"></i><span>Stock registers (if inventory affected)</span></li>
+                        <li><i class="fas fa-fire-extinguisher"></i><span>Fire brigade report</span></li>
+                        <li><i class="fas fa-camera"></i><span>Photographs/videos of damage</span></li>
+                        <li><i class="fas fa-file-invoice-dollar"></i><span>- Purchase bills, asset ledgers, maintenance records</span></li>
+                        <li><i class="fas fa-clipboard-check"></i><span>Electrical audit reports, AMC records (if applicable)</span></li>
+                    </ul>
+                </div>
+                
+                <!-- Support Panel -->
+                <div class="support-panel">
+                    <div class="section-label">
+                        <i class="fas fa-hands-helping"></i>
+                        <span>How RiskBirbal Supports You During Claims</span>
+                    </div>
+                    
+                    <div class="support-item">
+                        <h4><i class="fas fa-folder-open"></i> Structured Documentation</h4>
+                        <p>Our CRM-backed claims workflow ensures all documents are organised, complete, and ready for insurer review.</p>
+                    </div>
+                    
+                    <div class="support-item">
+                        <h4><i class="fas fa-user-tie"></i> Surveyor Coordination</h4>
+                        <p>We assist in coordinating surveyor visits and help ensure the correct information is shared during the assessment.</p>
+                    </div>
+                    
+                    <div class="support-item">
+                        <h4><i class="fas fa-lightbulb"></i> Technical Advisory</h4>
+                        <p>Our team interprets policy wording, warranties, and conditions to help avoid documentation gaps or compliance issues.</p>
+                    </div>
+                    
+                    <div class="support-item">
+                        <h4><i class="fas fa-chart-line"></i> Progress Tracking</h4>
+                        <p>You receive consistent updates on documentation, insurer queries, and next steps.</p>
+                    </div>
+                    
+                    <div class="support-item">
+                        <h4><i class="fas fa-handshake"></i> Dispute Avoidance</h4>
+                        <p>Through pre-loss guidance and clear documentation, we minimise areas where disputes commonly occur.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Challenges Section -->
+            <div class="challenges-section">
+                <div class="section-label">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <span>Common Claim Challenges & Prevention</span>
+                </div>
+                <div class="challenges-grid">
+                    <div class="challenge-card">
+                        <div class="challenge-header">
+                            <i class="fas fa-chart-line"></i>
+                            <h4>Underinsurance deductions</h4>
+                        </div>
+                        <div class="prevention-tag">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Early valuation guidance and sum-insured advisory.</span>
+                        </div>
+                    </div>
+                    
+                    <div class="challenge-card">
+                        <div class="challenge-header">
+                            <i class="fas fa-file-signature"></i>
+                            <h4>Warranties not complied</h4>
+                        </div>
+                        <div class="prevention-tag">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Advisory on fire safety, electrical audits, and AMC upkeep.</span>
+                        </div>
+                    </div>
+                    
+                    <div class="challenge-card">
+                        <div class="challenge-header">
+                            <i class="fas fa-file-medical"></i>
+                            <h4>Missing Documentation</h4>
+                        </div>
+                        <div class="prevention-tag">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Document checklists + CRM storage + periodic reminders.</span>
+                        </div>
+                    </div>
+                    
+                    <div class="challenge-card">
+                        <div class="challenge-header">
+                            <i class="fas fa-building"></i>
+                            <h4>Ambiguous occupancy details</h4>
+                        </div>
+                        <div class="prevention-tag">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Correct occupancy assessment during the buying stage.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Philosophy Box -->
+            <div class="philosophy-box">
+                <i class="fas fa-brain"></i>
+                <h3>RiskBirbal Claims Philosophy</h3>
+                <p>
+                    We believe claims are won or lost before a loss occurs—through the quality of information declared, the clarity of documentation, and the consistency of compliance. That is why our advisory is not limited to purchase; it extends into operational practices and documentation readiness.
+                </p>
+            </div>
+        
+            <div class="rb-sec-why-fire__compliance rb-sec-why-fire__compliance_border">
+                <div class="rb-sec-why-fire__disclaimer">
+                    This information is for educational purposes only. Claims are assessed and settled solely by the insurer based on policy terms, conditions, warranties, and underwriting requirements.
+                </div>
+            </div>
+        
+        </div>
+    </section>
+     <!-- Section 12: Compact FAQ Section with JavaScript -->
+    <section class="faq-section-compact" id="faqs">
+        <div class="container">
+            <!-- Header -->
+            <div class="compact-header">
+                <!-- <div class="compact-badge">Frequently Asked Questions</div> -->
+                <h1 class="compact-title">Fire Insurance – Frequently Asked Questions (FAQs)</h1>
+                <p class="compact-subtitle">
+                    These FAQs address the most important questions businesses ask when evaluating Fire Insurance. 
+                    Each answer is simplified for easy understanding while maintaining accuracy and compliance.
+                </p>
+            </div>
+            
+            <!-- FAQ Stats -->
+            <!-- <div class="faq-stats">
+                <div class="stat-box">
+                    <div class="stat-value">12</div>
+                    <div class="stat-label">Common Questions</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-value">100%</div>
+                    <div class="stat-label">Compliant Answers</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-value">24/7</div>
+                    <div class="stat-label">Accessible</div>
+                </div>
+            </div> -->
+            
+            <!-- Search Bar -->
+            <div class="search-container">
+                <div class="search-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <input type="text" class="search-box" placeholder="Search for questions about Fire Insurance...">
+            </div>
+            
+            <!-- FAQ Categories -->
+            <div class="faq-categories">
+                <div class="category-tab active" data-category="all">All Questions</div>
+                <div class="category-tab" data-category="coverage">Coverage</div>
+                <div class="category-tab" data-category="claims">Claims</div>
+                <div class="category-tab" data-category="pricing">Pricing</div>
+                <div class="category-tab" data-category="documents">Documents</div>
+            </div>
+            
+            <!-- FAQ Accordion -->
+            <div class="faq-accordion">
+                <!-- FAQ 1 -->
+                <div class="faq-item active" data-categories="coverage">
+                    <div class="faq-question">
+                        <div class="faq-number">1</div>
+                        <h3>What does Fire Insurance cover?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>
+                                Fire Insurance typically covers damage to buildings, machinery, stock, furniture, 
+                                and other business assets caused by fire and specified accidental perils. 
+                                Final coverage varies by insurer and policy wording.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="faq-item" data-categories="coverage">
+                    <div class="faq-question">
+                        <div class="faq-number">2</div>
+                        <h3>Is business interruption included in Fire Insurance?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>
+                                No. Business interruption or loss of profit cover is not included by default. 
+                                It must be purchased as an add-on to cover revenue loss due to downtime after a fire incident.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="faq-item" data-categories="coverage">
+                    <div class="faq-question">
+                        <div class="faq-number">3</div>
+                        <h3>What are the most common exclusions in Fire Insurance?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>
+                                Standard exclusions include intentional acts, war, nuclear risks, normal wear-and-tear, 
+                                electrical/mechanical breakdowns not caused by fire, and certain special perils unless 
+                                added separately. Refer to policy wording for exact exclusions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 4 -->
+                <div class="faq-item" data-categories="claims">
+                    <div class="faq-question">
+                        <div class="faq-number">4</div>
+                        <h3>How do insurers determine the claim amount?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>
+                                Claim payout depends on actual loss, sum insured, policy conditions, warranties, 
+                                underinsurance clauses, and documentation submitted. The insurer is the final 
+                                authority on claim decisions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 5 -->
+                <div class="faq-item" data-categories="claims,documents">
+                    <div class="faq-question">
+                        <div class="faq-number">5</div>
+                        <h3>What documents are required during a fire claim?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>
+                                Invoices, stock registers, purchase bills, fire brigade reports, photographs, 
+                                maintenance records, repair estimates, and policy documents are typically required. 
+                                Specific requirements vary by insurer.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 6 -->
+                <div class="faq-item" data-categories="coverage">
+                    <div class="faq-question">
+                        <div class="faq-number">6</div>
+                        <h3>Can Fire Insurance be customised for my industry?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>
+                                Yes. Fire Insurance can be tailored through add-ons like Business Interruption, 
+                                STFI, Earthquake, Escalation, Debris Removal, and others. Suitability depends on 
+                                your operations, location, and risk exposure.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 7 -->
+                <div class="faq-item" data-categories="pricing">
+                    <div class="faq-question">
+                        <div class="faq-number">7</div>
+                        <h3>How often should we update our sum insured?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>
+                                It is advisable to update asset values annually or whenever major purchases/expansions occur. 
+                                Incorrect valuation may lead to underinsurance penalties during claims.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 8 -->
+                <div class="faq-item" data-categories="coverage">
+                    <div class="faq-question">
+                        <div class="faq-number">8</div>
+                        <h3>Is Fire Insurance mandatory for businesses?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>
+                                It is mandatory in certain cases such as loan-funded properties, industrial licensing, 
+                                or contractual compliance. For most businesses, it is strongly recommended due to high 
+                                asset and continuity risk exposure.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 9 -->
+                <div class="faq-item" data-categories="claims">
+                    <div class="faq-question">
+                        <div class="faq-number">9</div>
+                        <h3>How does RiskBirbal help during claims?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>
+                                RiskBirbal supports documentation review, survey coordination, claim preparedness, 
+                                and communication. We help present the case accurately, but the insurer makes all final decisions.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 10 -->
+                <div class="faq-item" data-categories="pricing">
+                    <div class="faq-question">
+                        <div class="faq-number">10</div>
+                        <h3>How does Fire Insurance premium get calculated?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>
+                                Premium depends on asset values, occupancy type, fire load, protection systems, 
+                                add-ons selected, and insurer underwriting guidelines.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 11 -->
+                <div class="faq-item" data-categories="claims,pricing">
+                    <div class="faq-question">
+                        <div class="faq-number">11</div>
+                        <h3>What is underinsurance, and how does it affect claims?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>
+                                Underinsurance occurs when declared asset values are lower than actual values. 
+                                Insurers may apply proportionate deductions, reducing claim payouts. Correct valuation prevents this risk.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- FAQ 12 -->
+                <div class="faq-item" data-categories="coverage">
+                    <div class="faq-question">
+                        <div class="faq-number">12</div>
+                        <h3>Can I cover multiple locations under one Fire Insurance policy?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <div class="faq-answer-content">
+                            <p>
+                                Yes, but each location must be declared with its own risk details. Certain add-ons like 
+                                floater covers may apply based on insurer terms.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- No Results Message -->
+            <div class="no-results">
+                <i class="fas fa-search"></i>
+                <h3>No questions found</h3>
+                <p>Try searching with different keywords or browse all questions.</p>
+            </div>
+            
+            <!-- Contact CTA -->
+            <!-- <div class="faq-cta">
+                <i class="fas fa-comment-alt"></i>
+                <h3>Still have questions?</h3>
+                <p>
+                    Our insurance experts are ready to provide personalized guidance based on your specific business needs and risk profile.
+                </p>
+                <a href="#" class="cta-button">Contact Our Advisory Team</a>
+            </div> -->
+            <div class="rb-sec-why-fire__compliance rb-sec-why-fire__compliance_border">
+                <div class="rb-sec-why-fire__disclaimer">
+                   These FAQs are for educational purposes only. Insurance coverage, claims, and terms depend on insurer policy wording, underwriting requirements, and regulatory guidelines.
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- Section 13: Compact Legal Disclosures -->
+    <section class="legal-disclosures-compact" id="legal_disclosures">
+        <div class="container">
+            <!-- Header -->
+            <div class="compact-header">
+                <!-- <div class="compact-badge">Legal & Regulatory</div> -->
+                <h1 class="compact-title">Legal & Regulatory Disclosures</h1>
+                <p>The information provided on this page is intended solely for general educational and awareness purposes. It should not be treated as legal, financial, or professional insurance advice. For exact coverage, terms, and conditions, please refer to the insurer-issued policy wording, endorsements, schedules, and add-on documents.</p>
+            </div>
+            
+            <!-- Main Disclosures Grid -->
+            <div class="disclosures-grid">
+                <!-- Educational Content -->
+                <!-- <div class="disclosure-card">
+                    <h3><i class="fas fa-graduation-cap"></i> Educational Content</h3>
+                    <p>
+                       The information provided on this page is intended solely for general educational and awareness purposes. It should not be treated as legal, financial, or professional insurance advice. For exact coverage, terms, and conditions, please refer to the insurer-issued policy wording, endorsements, schedules, and add-on documents.
+                    </p>
+                </div> -->
+                
+                <!-- Coverage Variability -->
+                <div class="disclosure-card">
+                    <h3><i class="fas fa-exchange-alt"></i> Coverage Variability Disclaimer</h3>
+                    <p>
+                        Insurance coverage, features, exclusions, add-ons, and claim processes vary significantly between insurers. The content presented here is indicative and may not reflect the specific terms of your chosen insurer. Final coverage will depend on the underwriting guidelines, proposal form disclosures, inspections (if any), and insurer decision.
+                    </p>
+                </div>
+                
+                <!-- Claims Outcome -->
+                <div class="disclosure-card">
+                    <h3><i class="fas fa-file-contract"></i> Claims Outcome Disclaimer</h3>
+                    <p>
+                        All claims are assessed, processed, and settled solely by the insurer in accordance with policy terms and regulatory provisions. RiskBirbal provides documentation support and advisory assistance, but we do not influence, assure, or guarantee claim acceptance, claim amount, or settlement timelines.
+                    </p>
+                </div>
+               
+            </div>
+            
+            <!-- Broker Role Section -->
+            <div class="broker-section">
+                <h3><i class="fas fa-user-tie"></i> Broker Role Clarification (IRDAI Mandatory)</h3>
+                <p class="rb_title">RiskBirbal Insurance Brokers Pvt. Ltd. acts as an insurance broker and advisor. Our role includes:</p>
+                <div class="broker-grid">
+                    <div class="broker-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Understanding insurance requirements</span>
+                    </div>
+                    <div class="broker-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Assisting with product selection</span>
+                    </div>
+                    <div class="broker-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Preparing & submitting insurer RFQs</span>
+                    </div>
+                    <div class="broker-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Helping you compare insurer proposals</span>
+                    </div>
+                    <div class="broker-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Supporting documentation and servicing</span>
+                    </div>
+                    <div class="broker-item">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Assisting with claims coordination</span>
+                    </div>
+                </div>
+                <p style="color: #053e84; font-size: 0.9rem; font-weight: 600; margin-top: 20px; padding-left: 10px;">
+                    <i class="fas fa-info-circle"></i> However, the final authority on underwriting, pricing, policy issuance, and claim decisions rests exclusively with the insurer.
+                </p>
+            </div>
+
+             <div class="broker-section">
+                <h3>Data & Communication Consent</h3>
+                <p>By submitting your details, you authorise RiskBirbal to contact you for insurance advisory, proposal discussions, servicing updates, and claim-related communication through phone, email, or WhatsApp. Your data is handled in accordance with our Privacy Policy.</p>
+                
+             
+            </div>
+            
+            <!-- Regulatory Information -->
+            <div class="regulatory-info">
+                <h4><i class="fas fa-landmark"></i> Regulatory Disclosure</h4>
+                <div class="reg-details">
+                    <div class="reg-item">
+                        <div class="reg-label">Entity</div>
+                        <div class="reg-value">RiskBirbal Insurance Brokers Pvt. Ltd.</div>
+                    </div>
+                    <div class="reg-item">
+                        <div class="reg-label">License Type</div>
+                        <div class="reg-value">Direct (General) Insurance Broker</div>
+                    </div>
+                    <div class="reg-item">
+                        <div class="reg-label">License No.</div>
+                        <div class="reg-value">[Insert Valid License Number]</div>
+                    </div>
+                    <div class="reg-item">
+                        <div class="reg-label">Validity</div>
+                        <div class="reg-value">[Insert Validity Dates]</div>
+                    </div>
+                    <div class="reg-item">
+                        <div class="reg-label">Registered Office</div>
+                        <div class="reg-value">[Insert Address]</div>
+                    </div>
+                    <div class="reg-item">
+                        <div class="reg-label">Regulatory Authority</div>
+                        <div class="reg-value">IRDAI - www.irdai.gov.in</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Quick Notes -->
+            <div class="quick-notes">
+                <p>
+                    <span class="highlight">No Liability for Third-Party Information:</span> 
+                    RiskBirbal does not assume liability for errors arising from third-party insurer documents, policy wordings, industry sources, or regulatory changes. All users are advised to cross-check information directly with insurers.
+                </p>
+                <p>
+                    <span class="highlight">No Guarantee of Continuity:</span> 
+                    Products, features, premiums, insurer participation, add-ons, and regulatory norms may change without prior notice. RiskBirbal will update information as required but does not guarantee real-time reflection of insurer updates.
+                </p>
+                <p>
+                    <span class="highlight">Intellectual Property Notice:</span>
+                    All content, design elements, frameworks, advisory models, and process flows presented on this page form part of the RiskBirbal ecosystem and may not be reproduced, modified, or distributed without written permission.
+                </p>
+              
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 14: Ecosystem Deep Dive -->
+    <section class="ecosystem-section" id="riskbirbal_eco">
+        <div class="container">
+            <!-- Header -->
+            <div class="ecosystem-header">
+                <!-- <div class="ecosystem-badge">Complete Ecosystem</div> -->
+                <h1 class="ecosystem-title">The RiskBirbal Ecosystem: One Connected Insurance Operating System</h1>
+                <p class="ecosystem-intro">
+                   Every policy, quotation, claim, and servicing request inside RiskBirbal is powered by a unified ecosystem designed to integrate advisory expertise, underwriting accuracy, digital platforms, automation, lifecycle management, and claims intelligence. This ecosystem ensures that your business experiences insurance as a continuous, structured journey—not fragmented transactions.
+                </p>
+            </div>
+            
+            <!-- Purpose Block -->
+            <div class="purpose-block">
+                <div class="section-label">
+                    <i class="fas fa-bullseye"></i>
+                    <span>Purpose of the RiskBirbal Ecosystem</span>
+                </div>
+                <p style="color: #475569; margin-bottom: 25px; line-height: 1.6;">
+                    The RiskBirbal ecosystem acts as the central brain that aligns strategy, technology, underwriting logic, insurer communication, documentation standards, and client workflows. It is built for:
+                </p>
+                <div class="purpose-grid">
+                    <div class="purpose-item">
+                        <h4>Insurer Partners</h4>
+                        <p>Structured communication, complete documentation, standardised processes</p>
+                    </div>
+                    <div class="purpose-item">
+                        <h4>Corporate Risk Managers</h4>
+                        <p>Integrated advisory, technology platforms, lifecycle management</p>
+                    </div>
+                    <div class="purpose-item">
+                        <h4>Internal Teams</h4>
+                        <p>Underwriting, operations, CRM, servicing with structured tools</p>
+                    </div>
+                    <div class="purpose-item">
+                        <h4>Technology Teams</h4>
+                        <p>Product, UI/UX teams working on unified design system</p>
+                    </div>
+                </div>
+                <p class="technology_teams">Its purpose is to ensure one unified version of truth across all interactions and all insurance products.</p>
+            </div>
+            
+            <!-- Seven Governing Principles -->
+            <div class="principles-section">
+                <div class="section-label">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>The Seven Governing Principles</span>
+                </div>
+                <div class="principles-grid">
+                    <div class="principle-card">
+                        <!-- <div class="principle-number">1</div> -->
+                        <h3>Hybrid Tech + Human Excellence</h3>
+                        <p>Technology enhances capability; advisory expertise ensures correctness.</p>
+                    </div>
+                    <div class="principle-card">
+                        <!-- <div class="principle-number">2</div> -->
+                        <h3>Single Customer Identity</h3>
+                        <p>All platforms sync into one central client profile.</p>
+                    </div>
+                    <div class="principle-card">
+                        <!-- <div class="principle-number">3</div> -->
+                        <h3>Unified UI/UX Framework</h3>
+                        <p>A consistent design system across all portals ensures user familiarity.</p>
+                    </div>
+                    <div class="principle-card">
+                        <!-- <div class="principle-number">4</div> -->
+                        <h3>Integrated Advisory + Technology Model</h3>
+                        <p>Insurance buying, risk management, and digital platforms operate as a unified suite.</p>
+                    </div>
+                    <div class="principle-card">
+                        <!-- <div class="principle-number">5</div> -->
+                        <h3>Product-Wise Profitability Under One Brand</h3>
+                        <p>Each product follows its own P&L while maintaining brand consistency and quality.</p>
+                    </div>
+                    <div class="principle-card">
+                        <!-- <div class="principle-number">6</div> -->
+                        <h3>Deep Automation Across the Lifecycle</h3>
+                        <p>Automation powers quoting, servicing, follow-ups, and documentation.</p>
+                    </div>
+                    <div class="principle-card">
+                        <!-- <div class="principle-number">7</div> -->
+                        <h3>Enterprise-Grade Documentation & Compliance</h3>
+                        <p>Insurer-friendly processes ensure auditability and transparency.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Platform Map -->
+            <div class="platform-map">
+                <div class="section-label">
+                    <i class="fas fa-sitemap"></i>
+                    <span>What the Ecosystem Includes (Platform Map)</span>
+                </div>
+                <div class="categories-grid">
+                    <div class="category-card">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="fas fa-file-invoice"></i>
+                            </div>
+                            <h3>Quotation & Advisory Layer</h3>
+                        </div>
+                        <ul class="platform-list">
+                            <li><i class="fas fa-circle"></i> RBIQ: India’s intelligent RFQ and quotation automation engine</li>
+                            <li><i class="fas fa-circle"></i> Corporate buying journeys</li>
+                            <li><i class="fas fa-circle"></i> Fire, Marine, Liability</li>
+                            <li><i class="fas fa-circle"></i> EB, Engineering products</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <h3>Servicing & Lifecycle Management</h3>
+                        </div>
+                        <ul class="platform-list">
+                            <li><i class="fas fa-circle"></i> Operational CRM</li>
+                            <li><i class="fas fa-circle"></i> Portfolio CRM</li>
+                            <li><i class="fas fa-circle"></i> Surveyor integration</li>
+                            <li><i class="fas fa-circle"></i> Claims workflow</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <h3>Employee & Retail</h3>
+                        </div>
+                        <ul class="platform-list">
+                            <li><i class="fas fa-circle"></i>Wellconnect (HR, employees, claims, endorsements)</li>
+                            <li><i class="fas fa-circle"></i> Corporate VAS benefits </li>
+                            <li><i class="fas fa-circle"></i> Retail Motor, Life, Health</li>
+                            <li><i class="fas fa-circle"></i> Travel platforms</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="fas fa-project-diagram"></i>
+                            </div>
+                            <h3>NBFC & Special Programs</h3>
+                        </div>
+                        <ul class="platform-list">
+                            <li><i class="fas fa-circle"></i>NBFC platform (CD balance, issuance, finance reconciliation)</li>
+                            <li><i class="fas fa-circle"></i> CFA/Logistics Rapid Marine Booking  </li>
+                            <li><i class="fas fa-circle"></i> CAR/EAR Contractor Engineering Program  </li>
+                            <li><i class="fas fa-circle"></i> Fleet Insurance Program </li>
+                            <li><i class="fas fa-circle"></i> POSP (RBOne) agent platform </li>
+                        </ul>
+                    </div>
+                    
+                    <div class="category-card">
+                        <div class="category-header">
+                            <div class="category-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h3>Insights & Intelligence</h3>
+                        </div>
+                        <ul class="platform-list">
+                            <li><i class="fas fa-circle"></i> RiskMantra predictive risk analytics</li>
+                            <li><i class="fas fa-circle"></i> Asset Valuation Engine </li>
+                            <li><i class="fas fa-circle"></i> AI-driven follow-up engine</li>
+                            <li><i class="fas fa-circle"></i> WhatsApp/email automation</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Ecosystem Layers -->
+            <div class="layers-section">
+                <div class="section-label">
+                    <i class="fas fa-layer-group"></i>
+                    <span>The Four Ecosystem Layers</span>
+                </div>
+                <div class="layers-flow">
+                    <div class="layer-item">
+                        <div class="layer-number">1</div>
+                        <div class="layer-content">
+                            <h3>CUSTOMER LAYER</h3>
+                            <p>Corporates, SMEs, contractors, NBFC branches, employees, and retail customers interact through intuitive journeys.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="layer-item">
+                        <div class="layer-number">2</div>
+                        <div class="layer-content">
+                            <h3>INTERNAL OPERATIONS LAYER</h3>
+                            <p>Underwriters, claims teams, servicing executives, finance, RMs, PMT teams, and CRM workflows operate with structured, standardised tools.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="layer-item">
+                        <div class="layer-number">3</div>
+                        <div class="layer-content">
+                            <h3>TECHNOLOGY LAYER</h3>
+                            <p>RBIQ, CRM, Wellconnect, NBFC portal, Retail portal, and RiskMantra are interconnected systems powered by uniform design and data logic.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="layer-item">
+                        <div class="layer-number">4</div>
+                        <div class="layer-content">
+                            <h3>INSURER INTEGRATION LAYER</h3>
+                            <p>APIs, structured email RFQs, U/W frameworks, risk input templates, and documentation pipelines ensure insurer-friendly interactions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Why It Works -->
+            <div class="why-works">
+                <div class="section-label">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Why the Ecosystem Approach Works</span>
+                </div>
+                <div class="points-grid">
+                    <div class="point-item">
+                        <div class="point-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <p class="point-text">Businesses purchase emotionally but justify rationally.</p>
+                    </div>
+                    <div class="point-item">
+                        <div class="point-icon">
+                            <i class="fas fa-exchange-alt"></i>
+                        </div>
+                        <p class="point-text">Servicing gaps cause 78% of client migration between brokers.</p>
+                    </div>
+                    <div class="point-item">
+                        <div class="point-icon">
+                            <i class="fas fa-file-alt"></i>
+                        </div>
+                        <p class="point-text">Insurers prefer structured RFQs, complete documentation, and standardised data.</p>
+                    </div>
+                    <div class="point-item">
+                        <div class="point-icon">
+                            <i class="fas fa-handshake"></i>
+                        </div>
+                        <p class="point-text">Corporates seek one integrated partner for policies, claims, tech, and benefits.</p>
+                    </div>
+                    <div class="point-item">
+                        <div class="point-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <p class="point-text">Digital maturity is now a baseline expectation for enterprise insurance.</p>
+                    </div>
+                    <div class="point-item">
+                        <div class="point-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <p class="point-text">The RiskBirbal ecosystem operationalises these needs into a predictable, scalable, and brand-consistent model.</p>
+                    </div>
+                </div>
+            </div>
+            
+           <div class="rb-sec-why-fire__compliance">
+                <div class="rb-sec-why-fire__disclaimer">
+                   RiskBirbal’s ecosystem ensures that every policy issued, every quote prepared, and every claim handled follows a consistent, structured, and data-driven methodology. This creates a long-term, measurable, and reliable insurance experience for your organisation.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Attractive Section 15: Conversion Booster -->
+    <section class="attractive-conversion" id="combined_summary">
+        <div class="container">
+            <!-- Main Header -->
+            <div class="main-header">
+                <!-- <div class="main-badge">Complete Solution Summary</div> -->
+                <h1 class="main-title">Your Complete <span>Fire Insurance</span> Solution</h1>
+                <p class="main-subtitle">
+                    Backed by Advisory + Technology + Claims Expertise
+                </p>
+                <p style="color: #64748b; margin: 10px auto 0; line-height: 1.6;">
+                   You now have a complete understanding of how Fire Insurance protects your business, what it covers, what it excludes, and how RiskBirbal supports you through quotations, compliance, servicing, and claims. Before you move forward, here is a quick snapshot of why choosing RiskBirbal ensures a structured and confident insurance journey.
+                </p>
+            </div>
+            
+            <!-- Cards Grid -->
+            <div class="cards-grid">
+                <!-- Left Column -->
+                <div class="grid-left">
+                    <p>What you get with fire Insurance</p>
+                    <div class="feature-card protection">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-building-shield"></i>
+                            </div>
+                            <h3>Comprehensive Asset Protection</h3>
+                        </div>
+                        <p>
+                            Covers buildings, machinery, inventory, and operational assets from fire and allied perils.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card rfq">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <h3>Operational Continuity</h3>
+                        </div>
+                        <p>
+                            Minimises downtime impact through add-ons like Business Interruption and Increased Cost of Working.
+                        </p>
+                    </div>
+
+                    <div class="feature-card rfq">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-file-alt"></i>
+                            </div>
+                            <h3>Regulatory & Contractual Compliance  </h3>
+                        </div>
+                        <p>
+                           Supports requirements from lenders, landlords, enterprise clients, and industrial authorities.
+                        </p>
+                    </div>
+                </div>
+                
+                <!-- Right Column -->
+                <div class="grid-right">
+                    <p>Why RiskBirbal Makes it Better</p>
+                    <div class="feature-card continuity">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <h3>Structured, Insurer-Ready RFQs  </h3>
+                        </div>
+                        <p>
+                           RBIQ ensures your RFQs are accurate, complete, and aligned with underwriting expectations.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card claims">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-hands-helping"></i>
+                            </div>
+                            <h3>End-to-End Claims Support</h3>
+                        </div>
+                        <p>
+                           Our advisory team guides documentation, coordinates surveyor interactions, and tracks claim progress.
+                        </p>
+                    </div>
+                    <div class="feature-card claims">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-hands-helping"></i>
+                            </div>
+                            <h3>Unified Insurance Ecosystem  </h3>
+                        </div>
+                        <p>
+                           All policies, claims, endorsements, and renewals managed via our integrated CRM + RBIQ + Wellconnect + RiskMantra platforms.
+                        </p>
+                    </div>
+                    <div class="feature-card claims">
+                        <div class="card-header">
+                            <div class="card-icon">
+                                <i class="fas fa-hands-helping"></i>
+                            </div>
+                            <h3>Transparent, Advisory-Led Guidance</h3>
+                        </div>
+                        <p>
+                           We simplify complex terms, prevent underinsurance, ensure compliance, and highlight grey areas upfront.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Journey Timeline -->
+            <div class="journey-timeline">
+                <div class="timeline-header">
+                    <h2>How Your Journey Continues</h2>
+                    <p>This block summarises the seamless continuation of your buying process:</p>
+                </div>
+                
+                <div class="timeline-steps">
+                    <div class="step">
+                        <div class="step-circle">1</div>
+                        <div class="step-text">Proceed to the Fire Product Variant Selection Page</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-circle">2</div>
+                        <div class="step-text">Choose your coverage structure (BSUS, BLUS, IAR, etc.)  </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-circle">3</div>
+                        <div class="step-text">Fill in necessary details for accurate quotations</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-circle">4</div>
+                        <div class="step-text">Receive structured proposals from multiple insurers</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-circle">5</div>
+                        <div class="step-text">Compare coverage, exclusions, add-ons, and pricing</div>
+                    </div>
+                    <div class="step">
+                        <div class="step-circle">6</div>
+                        <div class="step-text">Finalise the best-fit option with advisory support</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Confidence Section -->
+            <div class="confidence-section">
+                <div class="confidence-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h2>Final Confidence Message</h2>
+                <p>
+                    When you choose RiskBirbal, you choose clarity, structure, and continuous support—not just at the time of purchase, but across claims, renewals, compliance, and asset planning. Our goal is to ensure every insurance decision you make is informed, accurate, and aligned with your business goals.
+                </p>
+            </div>
+            
+            <!-- Final CTA -->
+            <div class="final-cta">
+                <div class="cta-container">
+                    <h2 class="cta-title">Ready to Continue?</h2>
+                    <p class="cta-subtitle">Proceed to the next step to choose the right Fire Insurance structure for your business.</p>
+                    
+                    <a href="#" class="cta-button">
+                        Continue Your Journey
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    
+                    <p class="compliance-note">
+                        This summary is for educational purposes only. Actual coverage, processes, and insurer 
+                        responses depend on underwriting guidelines, policy wording, and regulatory requirements.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- blog section -->
+
+<section class="fire-blog" id="fire_insurance">
+
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center">
+            <h3 class="text-primary-dark">Fire Insurance Articles</h3>
+
+            <div class="blog-arrows">
+            <button class="arrow-btn" id="prevBtn">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button class="arrow-btn" id="nextBtn">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+            </div>
+        </div>
+
+        <ul class="nav blog-tabs mb-2">
+            <li class="nav-item">
+            <button class="nav-link active" data-target="#popular">Popular Articles</button>
+            </li>
+            <li class="nav-item">
+            <button class="nav-link" data-target="#recent">Recent Articles</button>
+            </li>
+        </ul>
+
+        <div class="blog-slider-wrapper active" id="popular">
+            <div class="blog-slider">
+
+            <!-- Card -->
+            <div class="blog-card">
+                <img src="https://picsum.photos/600/350?1">
+                <h5>What does RSMD mean in Fire Insurance?</h5>
+                <p>RSMD covers riots, strikes and malicious damage risks…
+                <a href="#">Read more</a>
+                </p>
+
+            <div class="blog-footer">
+            <span class="blog-date">
+            <i class="fa-regular fa-clock"></i>
+            26 Dec 2022 by  
+            </span>
+
+            <span class="blog-views">
+            <i class="fa-regular fa-eye"></i>
+            9700 Views
+            </span>
+        </div>
+
+            </div>
+
+            <div class="blog-card">
+                <img src="https://picsum.photos/600/350?2">
+                <h5>BLUS Insurance Policy Explained</h5>
+                <p>Bharat Laghu Udyam Suraksha policy explained…
+                <a href="#">Read more</a>
+                </p>
+
+                <div class="blog-footer">
+            <span class="blog-date">
+            <i class="fa-regular fa-clock"></i>
+            26 Dec 2022 by  
+            </span>
+
+            <span class="blog-views">
+            <i class="fa-regular fa-eye"></i>
+            9700 Views
+            </span>
+        </div>
+            </div>
+
+            <div class="blog-card">
+                <img src="https://picsum.photos/600/350?3">
+                <h5>Fire Insurance Coverage</h5>
+                <p>Know what is covered and excluded…
+                <a href="#">Read more</a>
+                </p>
+
+                <div class="blog-footer">
+            <span class="blog-date">
+            <i class="fa-regular fa-clock"></i>
+            26 Dec 2022 by  
+            </span>
+
+            <span class="blog-views">
+            <i class="fa-regular fa-eye"></i>
+            9700 Views
+            </span>
+        </div>
+            </div>
+
+            <div class="blog-card">
+                <img src="https://picsum.photos/600/350?4">
+                <h5>Fire Insurance Claim Process</h5>
+                <p>Step-by-step guide to claim…
+                <a href="#">Read more</a>
+                </p>
+                <div class="blog-footer">
+            <span class="blog-date">
+            <i class="fa-regular fa-clock"></i>
+            26 Dec 2022 by  
+            </span>
+
+            <span class="blog-views">
+            <i class="fa-regular fa-eye"></i>
+            9700 Views
+            </span>
+        </div>
+            </div>
+
+            <div class="blog-card">
+                <img src="https://picsum.photos/600/350?5">
+                <h5>Fire Policy Benefits</h5>
+                <p>Why fire insurance is important…
+                <a href="#">Read more</a>
+                </p>
+                <div class="blog-footer">
+            <span class="blog-date">
+            <i class="fa-regular fa-clock"></i>
+            26 Dec 2022 by  
+            </span>
+
+            <span class="blog-views">
+            <i class="fa-regular fa-eye"></i>
+            9700 Views
+            </span>
+        </div>
+            </div>
+
+            </div>
+        </div>
+
+        <div class="blog-slider-wrapper" id="recent">
+            <div class="blog-slider">
+
+            <div class="blog-card">
+                <img src="https://picsum.photos/600/350?6">
+                <h5>SFSP vs BLUS vs BSUS</h5>
+                <p>Key differences explained…
+                <a href="#">Read more</a>
+                </p>
+                <div class="blog-footer">
+            <span class="blog-date">
+            <i class="fa-regular fa-clock"></i>
+            26 Dec 2022 by  
+            </span>
+
+            <span class="blog-views">
+            <i class="fa-regular fa-eye"></i>
+            9700 Views
+            </span>
+        </div>
+            </div>
+
+            <div class="blog-card">
+                <img src="https://picsum.photos/600/350?7">
+                <h5>Fire Risk Assessment Guide</h5>
+                <p>How to evaluate fire risk…
+                <a href="#">Read more</a>
+                </p>
+                <div class="blog-footer">
+            <span class="blog-date">
+            <i class="fa-regular fa-clock"></i>
+            26 Dec 2022 by  
+            </span>
+
+            <span class="blog-views">
+            <i class="fa-regular fa-eye"></i>
+            9700 Views
+            </span>
+        </div>
+            </div>
+
+            <div class="blog-card">
+                <img src="https://picsum.photos/600/350?8">
+                <h5>New IRDAI Fire Rules</h5>
+                <p>Latest updates you must know…
+                <a href="#">Read more</a>
+                </p>
+                <div class="blog-footer">
+            <span class="blog-date">
+            <i class="fa-regular fa-clock"></i>
+            26 Dec 2022 by  
+            </span>
+
+            <span class="blog-views">
+            <i class="fa-regular fa-eye"></i>
+            9700 Views
+            </span>
+        </div>
+            </div>
+
+            </div>
+        </div>
+        </div>
+
+</section>
+
+<!-- user review section -->
+
+<section class="pb-review-section" id="rb_bussiness">
+
+ <div class="container">
+     <div class="pb-review-top">
+    <h3>RiskBirbal for Business – Fire Insurance – Customer Reviews</h3>
+    <a href="#" class="view-all">View all 83 reviews</a>
+  </div>
+
+  <div class="pb-review-summary">
+    <div>
+      <div class="circle">4.3</div>
+      <small>out of 5</small><br>
+      <small>Based on 83 reviews</small>
+    </div>
+
+    <div class="rating-bars">
+      <div><span>★★★★★</span><div class="bar w80"></div><small>66</small></div>
+      <div><span>★★★★☆</span><div class="bar w60"></div><small>13</small></div>
+      <div><span>★★★☆☆</span><div class="bar w20"></div><small>4</small></div>
+      <div><span>★★☆☆☆</span><div class="bar w0"></div><small>0</small></div>
+      <div><span>★☆☆☆☆</span><div class="bar w0"></div><small>0</small></div>
+    </div>
+  </div>
+
+  <div class="pb-slider-area">
+    <button class="side-arrow left " id="prev"><i class="fa fa-chevron-left"></i></button>
+    <button class="side-arrow right" id="next"><i class="fa fa-chevron-right"></i></button>
+
+    <div class="pb-slider-wrapper">
+      <div class="pb-slider" id="slider">
+
+        <!-- CARDS -->
+        <div class="pb-card">
+          <div class="d-flex justify-content-between">
+            <div class="pb-stars">★★★★★ <b>4.6</b></div>
+          <small>Jan 02, 2025</small>
+          </div>
+          <h4>Manoj</h4>
+          <p>Extensive cover with great features.</p>
+          <div class="pb-footer"><i class="fa fa-location-dot"></i> Bengaluru</div>
+        </div>
+
+        <div class="pb-card">
+           <div class="d-flex justify-content-between">
+            <div class="pb-stars">★★★★★ <b>4.6</b></div>
+          <small>Jan 02, 2025</small>
+          </div>
+          <h4>Tanay</h4>
+          <p>User friendly website and smooth process.</p>
+          <div class="pb-footer"><i class="fa fa-location-dot"></i> HP</div>
+        </div>
+
+        <div class="pb-card">
+           <div class="d-flex justify-content-between">
+            <div class="pb-stars">★★★★★ <b>4.6</b></div>
+          <small>Jan 02, 2025</small>
+          </div>
+          <h4>Rohit</h4>
+          <p>Plans are affordable and reliable.</p>
+          <div class="pb-footer"><i class="fa fa-location-dot"></i> MH</div>
+        </div>
+
+        <div class="pb-card">
+          <div class="d-flex justify-content-between">
+            <div class="pb-stars">★★★★★ <b>4.6</b></div>
+          <small>Jan 02, 2025</small>
+          </div>
+          <h4>Sunil</h4>
+          <p>Insurance helped recover losses.</p>
+          <div class="pb-footer"><i class="fa fa-location-dot"></i> Bihar</div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="pb-write-review text-center my-4">
+  <button id="writeReviewBtn" class="btn-review">
+    <i class="fa-regular fa-pen-to-square"></i> Write a Review
+  </button>
+
+  <div class="review-form" id="reviewForm">
+    <textarea placeholder="Write your review here..."></textarea>
+    <button class="submit-review">Submit Review</button>
+  </div>
+</div>
+
+  </div>
+ </div>
+</section>
+
+    <!-- faq js is here -->
+     <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqItems = document.querySelectorAll('.faq-item');
+            const searchBox = document.querySelector('.search-box');
+            const categoryTabs = document.querySelectorAll('.category-tab');
+            const noResults = document.querySelector('.no-results');
+            
+            faqItems[0].classList.add('active');
+        
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                
+                question.addEventListener('click', () => {
+              
+                    faqItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.classList.remove('active');
+                        }
+                    });
+                    
+                    item.classList.toggle('active');
+                });
+            });
+            
+            searchBox.addEventListener('input', function() {
+                const searchTerm = this.value.toLowerCase().trim();
+                let visibleCount = 0;
+                
+                faqItems.forEach(item => {
+                    const question = item.querySelector('h3').textContent.toLowerCase();
+                    const answer = item.querySelector('p').textContent.toLowerCase();
+                    const isVisible = question.includes(searchTerm) || answer.includes(searchTerm);
+                    
+                    if (isVisible) {
+                        item.style.display = 'block';
+                        visibleCount++;
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+                
+                if (visibleCount === 0 && searchTerm !== '') {
+                    noResults.style.display = 'block';
+                } else {
+                    noResults.style.display = 'none';
+                }
+            });
+            categoryTabs.forEach(tab => {
+                tab.addEventListener('click', function() {
+                    const category = this.getAttribute('data-category');
+                    categoryTabs.forEach(t => t.classList.remove('active'));
+                    this.classList.add('active');
+                    
+                    let visibleCount = 0;
+                    
+                    faqItems.forEach(item => {
+                        const categories = item.getAttribute('data-categories').split(',');
+                        
+                        if (category === 'all' || categories.includes(category)) {
+                            item.style.display = 'block';
+                            visibleCount++;
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                    if (visibleCount === 0) {
+                        noResults.style.display = 'block';
+                    } else {
+                        noResults.style.display = 'none';
+                    }
+                });
+            });
+            
+            if (window.location.hash === '#faq') {
+                document.querySelector('.faq-section-compact').scrollIntoView({ 
+                    behavior: 'smooth' 
+                });
+            }
+            
+            // Add animation on scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+            faqItems.forEach(item => {
+                item.style.opacity = '0';
+                item.style.transform = 'translateY(20px)';
+                item.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                observer.observe(item);
+            });
+        });
+    </script>
+
+    <!-- new arrow button left right js code is here -->
+
+    <script>
+  const container = document.querySelector('.rb-sec-lob-nav__container');
+  const leftArrow = document.querySelector('.rb-nav-arrow.left');
+  const rightArrow = document.querySelector('.rb-nav-arrow.right');
+
+  const scrollAmount = 200;
+
+  leftArrow.addEventListener('click', () => {
+    container.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+  });
+
+  rightArrow.addEventListener('click', () => {
+    container.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+  });
+</script>
+
+<!-- stickey navigation -->
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+  const sticky = document.querySelector(".rb-sec-lob-nav__sticky");
+  const wrap = document.querySelector(".rb-sec-lob-nav__wrap");
+  const tabsContainer = document.querySelector(".rb-sec-lob-nav__container");
+  const tabs = document.querySelectorAll(".rb-sec-lob-nav__tab");
+  const leftArrow = document.querySelector(".rb-nav-arrow.left");
+  const rightArrow = document.querySelector(".rb-nav-arrow.right");
+
+  if (!sticky || !wrap || !tabs.length) return;
+
+  let stickyHeight = sticky.offsetHeight;
+  let isAutoScrolling = false;
+
+  window.addEventListener("scroll", () => {
+
+    if (isAutoScrolling) return;
+
+    const wrapTop = wrap.getBoundingClientRect().top;
+
+    if (wrapTop <= 0) {
+      sticky.classList.add("is-fixed");
+      document.body.style.paddingTop = stickyHeight + "px";
+    } else {
+      sticky.classList.remove("is-fixed");
+      document.body.style.paddingTop = "0px";
+    }
+  });
+
+  tabs.forEach(tab => {
+    tab.addEventListener("click", function (e) {
+      e.preventDefault();
+
+      const target = document.querySelector(this.getAttribute("href"));
+      if (!target) return;
+
+      isAutoScrolling = true;
+      stickyHeight = sticky.offsetHeight;
+
+      const y =
+        target.getBoundingClientRect().top +
+        window.pageYOffset -
+        stickyHeight -
+        10;
+
+      tabs.forEach(t => t.classList.remove("is-active"));
+      this.classList.add("is-active");
+
+      window.scrollTo({ top: y, behavior: "smooth" });
+
+      this.scrollIntoView({
+        behavior: "smooth",
+        inline: "center",
+        block: "nearest"
+      });
+
+      setTimeout(() => {
+        isAutoScrolling = false;
+      }, 800);
+    });
+  });
+
+  const sections = Array.from(tabs)
+    .map(tab => document.querySelector(tab.getAttribute("href")))
+    .filter(Boolean);
+
+  window.addEventListener("scroll", () => {
+
+    if (isAutoScrolling) return;
+
+    stickyHeight = sticky.offsetHeight;
+    let currentSection = null;
+
+    sections.forEach(section => {
+      const sectionTop =
+        section.getBoundingClientRect().top + window.pageYOffset;
+
+      if (window.pageYOffset >= sectionTop - stickyHeight - 20) {
+        currentSection = section;
+      }
+    });
+
+    if (currentSection) {
+      const activeTab = document.querySelector(
+        `.rb-sec-lob-nav__tab[href="#${currentSection.id}"]`
+      );
+
+      if (activeTab && !activeTab.classList.contains("is-active")) {
+        tabs.forEach(t => t.classList.remove("is-active"));
+        activeTab.classList.add("is-active");
+
+        activeTab.scrollIntoView({
+          behavior: "smooth",
+          inline: "center",
+          block: "nearest"
+        });
+      }
+    }
+  });
+
+  const scrollAmount = 180;
+
+  if (leftArrow) {
+    leftArrow.addEventListener("click", () => {
+      tabsContainer.scrollBy({ left: -scrollAmount, behavior: "smooth" });
+    });
+  }
+
+  if (rightArrow) {
+    rightArrow.addEventListener("click", () => {
+      tabsContainer.scrollBy({ left: scrollAmount, behavior: "smooth" });
+    });
+  }
+
+});
+</script>
+
+<!-- blog section js is here -->
+
+<script>
+    const tabs = document.querySelectorAll(".blog-tabs .nav-link");
+    const nextBtn = document.getElementById("nextBtn");
+    const prevBtn = document.getElementById("prevBtn");
+
+    let activeWrapper, slider, cards;
+    let index = 0;
+    let cardWidth = 0;
+    let originalCount = 0;
+
+    function initSlider(wrapper) {
+    slider = wrapper.querySelector(".blog-slider");
+
+    slider.querySelectorAll(".clone").forEach(c => c.remove());
+
+    cards = slider.children;
+    originalCount = cards.length;
+
+    [...cards].forEach(card => {
+        const clone = card.cloneNode(true);
+        clone.classList.add("clone");
+        slider.appendChild(clone);
+    });
+
+    index = 0;
+    slider.style.transition = "none";
+    slider.style.transform = "translateX(0)";
+
+    setTimeout(() => {
+        cardWidth = cards[0].offsetWidth + 24;
+        slider.style.transition = "transform .45s ease";
+    }, 50);
+    }
+
+    nextBtn.onclick = () => {
+    index++;
+    slider.style.transform = `translateX(-${index * cardWidth}px)`;
+
+    if (index === originalCount) {
+        setTimeout(() => {
+        slider.style.transition = "none";
+        index = 0;
+        slider.style.transform = "translateX(0)";
+        slider.offsetHeight;
+        slider.style.transition = "transform .45s ease";
+        }, 450);
+    }
+    };
+    prevBtn.onclick = () => {
+    if (index === 0) {
+        slider.style.transition = "none";
+        index = originalCount;
+        slider.style.transform = `translateX(-${index * cardWidth}px)`;
+        slider.offsetHeight;
+        slider.style.transition = "transform .45s ease";
+    }
+
+    index--;
+    slider.style.transform = `translateX(-${index * cardWidth}px)`;
+    };
+
+    tabs.forEach(tab => {
+    tab.addEventListener("click", () => {
+        tabs.forEach(t => t.classList.remove("active"));
+        tab.classList.add("active");
+
+        document
+        .querySelectorAll(".blog-slider-wrapper")
+        .forEach(w => w.classList.remove("active"));
+
+        activeWrapper = document.querySelector(tab.dataset.target);
+        activeWrapper.classList.add("active");
+
+        initSlider(activeWrapper);
+    });
+    });
+
+    activeWrapper = document.querySelector(".blog-slider-wrapper.active");
+    initSlider(activeWrapper);
+
+    window.addEventListener("resize", () => initSlider(activeWrapper));
+</script>
+
+<!-- user review js is here -->
+
+<script>
+(function () {
+
+  const pbSlider = document.getElementById("slider");
+  const pbNext = document.getElementById("next");
+  const pbPrev = document.getElementById("prev");
+
+  if (!pbSlider) return;
+
+  let pbIndex = 1;
+  let pbCards = pbSlider.children;
+
+  /* CLONE FIRST & LAST */
+  const pbFirst = pbCards[0].cloneNode(true);
+  const pbLast = pbCards[pbCards.length - 1].cloneNode(true);
+
+  pbSlider.appendChild(pbFirst);
+  pbSlider.insertBefore(pbLast, pbCards[0]);
+
+  function pbCardSize() {
+    return pbSlider.children[0].offsetWidth + 20;
+  }
+
+  pbSlider.style.transform = `translateX(-${pbCardSize()}px)`;
+
+  pbNext.addEventListener("click", () => {
+    pbIndex++;
+    pbSlider.style.transform = `translateX(-${pbCardSize() * pbIndex}px)`;
+  });
+
+  pbPrev.addEventListener("click", () => {
+    pbIndex--;
+    pbSlider.style.transform = `translateX(-${pbCardSize() * pbIndex}px)`;
+  });
+
+  pbSlider.addEventListener("transitionend", () => {
+
+    if (pbSlider.children[pbIndex] === pbFirst) {
+      pbSlider.style.transition = "none";
+      pbIndex = 1;
+      pbSlider.style.transform = `translateX(-${pbCardSize()}px)`;
+      pbSlider.offsetHeight;
+      pbSlider.style.transition = "transform .45s ease";
+    }
+
+    if (pbSlider.children[pbIndex] === pbLast) {
+      pbSlider.style.transition = "none";
+      pbIndex = pbSlider.children.length - 2;
+      pbSlider.style.transform = `translateX(-${pbCardSize() * pbIndex}px)`;
+      pbSlider.offsetHeight;
+      pbSlider.style.transition = "transform .45s ease";
+    }
+
+  });
+
+})();
+</script>
+<script>
+(function(){
+  const btn = document.getElementById("writeReviewBtn");
+  const form = document.getElementById("reviewForm");
+  const submit = form.querySelector(".submit-review");
+
+  btn.addEventListener("click",()=>{
+    form.style.display = "block";
+    btn.style.display = "none";
+  });
+
+  submit.addEventListener("click",()=>{
+    form.style.display = "none";
+    btn.style.display = "inline-block";
+    form.querySelector("textarea").value = "";
+  });
+})();
+</script>
+
+</body>
+</html> 
